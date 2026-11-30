@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <!-- Background for the closing "This is water" slide: deep water, light
+       shafts from the surface, a bright surface band. Made for this deck. -->
+  <defs>
+    <linearGradient id="deep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b7a86"/>
+      <stop offset="0.35" stop-color="#0d4c58"/>
+      <stop offset="0.75" stop-color="#062a33"/>
+      <stop offset="1" stop-color="#03161b"/>
+    </linearGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9fbf5" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#d9fbf5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="surface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bff3ec" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#bff3ec" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#deep)"/>
+  <g fill="url(#ray)">
+    <polygon points="180,0 300,0 520,1000 260,1000"/>
+    <polygon points="520,0 580,0 720,900 560,900"/>
+    <polygon points="820,0 960,0 1180,1000 900,1000"/>
+    <polygon points="1180,0 1230,0 1330,820 1200,820"/>
+    <polygon points="1390,0 1500,0 1640,1000 1460,1000"/>
+  </g>
+  <rect width="1600" height="90" fill="url(#surface)"/>
+  <path d="M0,18 Q100,6 200,18 T400,18 T600,18 T800,18 T1000,18 T1200,18 T1400,18 T1600,18" fill="none" stroke="#e8fffb" stroke-opacity="0.35" stroke-width="3"/>
+</svg>

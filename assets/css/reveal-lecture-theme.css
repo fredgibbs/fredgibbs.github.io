@@ -106,6 +106,14 @@
  *                    .detail lines are set smaller to make the room. For an
  *                    explainer whose image is worth reading closely. Keep the
  *                    quotation under about 35 words and a single .detail paragraph
+ *           .with-figure.wide.compact.large.review — the image-review slide:
+ *                    a discussion slide beside a picture the room has just
+ *                    seen full-bleed. Caption-size figcaption; the .question,
+ *                    one .reveal-block and the .takehome in the text column;
+ *                    a .two-up div in the <figure> holds a pair, side by
+ *                    side for portraits, .two-up.stack for two landscapes
+ *   .cards.four    — four abreast, for an arc of more than four parts
+ *   ul.credits     — the image-credits slide closing an image-review deck
  *
  * Add `fragment` to any of the above to have it reveal on click, per
  * reveal.js convention. To have one fragment replace another in place
@@ -590,6 +598,42 @@ html, body, .reveal {
 	line-height: 1.45;
 }
 
+/* Four abreast, two rows: an arc of up to eight parts, as in a review deck
+   built on one picture pair per week. Headings and prose run a step smaller,
+   so keep each card to a heading and one sentence. */
+.reveal .cards.four {
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 0.6em 0.8em;
+}
+
+.reveal .cards.four .card h4 {
+	font-size: 0.5em;
+}
+
+.reveal .cards.four .card p {
+	font-size: 0.38em;
+	line-height: 1.4;
+}
+
+/* Three abreast, three rows: an arc of nine parts. Four abreast would leave
+   the ninth card alone on a third row and run off the slide; wider columns
+   wrap less, so three rows at the .four type sizes still fit. */
+.reveal .cards.nine {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 0.45em 0.9em;
+	margin-top: 0.5em;
+}
+
+.reveal .cards.nine .card h4 {
+	font-size: 0.5em;
+	margin-bottom: 0.15em;
+}
+
+.reveal .cards.nine .card p {
+	font-size: 0.38em;
+	line-height: 1.35;
+}
+
 .reveal .card {
 	border-top: 2px solid var(--ts-heading-2);
 	padding: 0.4em 0 0 0;
@@ -898,6 +942,110 @@ html, body, .reveal {
 	margin-bottom: 0.9em;
 }
 
+/* .review: the image-review slide, for a review deck built on pictures
+   (first used by courses/making-history/slides/course-review). It is a
+   discussion slide with the pictures as large as a readable text column
+   allows, and no caption: the room has just seen them full-bleed and works
+   from them, and what a caption would say goes in the speaker notes
+   (<aside class="notes">). The text column carries the discussion slide's
+   beats in order: .question first, then at most one .reveal-block (usually
+   a .compare), then the .takehome. The image column is capped at 500px
+   wide, which leaves the text column about 430px; pictures run up to 490px
+   tall, the room under the headline. With two pictures, put both <img> in a
+   <div class="two-up"> inside the <figure>. */
+.reveal .with-figure.wide.compact.large.review img {
+	max-width: 500px;
+	max-height: 490px;
+}
+
+.reveal .with-figure.wide.compact.large.review .body .question {
+	font-size: 0.5em;
+	line-height: 1.32;
+	margin-top: 0;
+}
+
+.reveal .with-figure.wide.compact.large.review .body .takehome p {
+	font-size: 0.48em;
+	line-height: 1.24;
+}
+
+/* Portraits, and a portrait paired with a landscape, sit side by side:
+   each up to half the image column. */
+.reveal .with-figure.wide.compact.large.review .two-up {
+	display: flex;
+	gap: 10px;
+	align-items: flex-start;
+}
+
+.reveal .with-figure.wide.compact.large.review .two-up img {
+	max-width: 245px;
+	max-height: 490px;
+}
+
+/* Two landscape pictures stack, one above the other, so each keeps the full
+   column width; side by side they come out as two strips. */
+.reveal .with-figure.wide.compact.large.review .two-up.stack {
+	flex-direction: column;
+	gap: 10px;
+}
+
+.reveal .with-figure.wide.compact.large.review .two-up.stack img {
+	max-width: 500px;
+	max-height: 240px;
+}
+
+/* Four single pictures the room has just seen, one per bleed slide, recalled
+   as a 2x2 grid beside the text: the uses-of-history run. Each cell is a
+   fixed box and the picture is contained in it, never cropped, so a portrait
+   postcard sits beside landscape paintings without losing anything. */
+.reveal .with-figure.wide.compact.large.review .four-up {
+	display: grid;
+	grid-template-columns: repeat(2, 245px);
+	grid-auto-rows: 235px;
+	gap: 10px;
+}
+
+.reveal .with-figure.wide.compact.large.review .four-up img {
+	width: 100%;
+	height: 100%;
+	max-width: none;
+	max-height: none;
+	object-fit: contain;
+	box-shadow: none;
+	border: 0;
+	padding: 0;
+	background: transparent;
+}
+
+/* ul.credits: the image-credits slide that closes an image-review deck, one
+   item per picture: maker and title, where it is held, the license, and a
+   link to the original digital source. Small sans in two columns (add
+   .three for a long list); it is a reference for the posted deck, not
+   something to read aloud. */
+.reveal ul.credits {
+	display: block;
+	list-style: none;
+	columns: 2;
+	column-gap: 1.6em;
+	font-family: 'Inter', system-ui, sans-serif;
+	font-size: 0.3em;
+	line-height: 1.35;
+	color: var(--ts-text-muted);
+	margin: 0.4em 0 0 0;
+	padding: 0;
+}
+
+.reveal ul.credits.three { columns: 3; column-gap: 1.3em; font-size: 0.27em; }
+
+.reveal ul.credits li {
+	break-inside: avoid;
+	margin: 0 0 0.5em 0;
+}
+
+.reveal ul.credits strong { color: var(--ts-text); font-weight: 600; }
+.reveal ul.credits em { font-style: italic; }
+.reveal ul.credits a { color: var(--ts-heading-2); text-decoration: underline; text-underline-offset: 0.15em; }
+
 /* The credit under the picture: wrap the image in a <figure> with a
    <figcaption>. The figure shrinks to the image's width, so the credit wraps
    neatly under the picture instead of running across the slide. Set like the
@@ -1022,3 +1170,77 @@ html, body, .reveal {
 
 .reveal .throughline .answer.next .num,
 .reveal .throughline .answer.next p { color: var(--ts-border); }
+
+/* section.water: the closing "This is water" slide of the course review
+   (making-history/slides/course-review). A deep-water gradient set with
+   data-background-gradient, bubbles rising behind the text, and the
+   fish's lines set large. reveal 3.8 has no data-background-gradient, so
+   the water is an SVG background image (course-review/images/water.svg). Lines: p.fish (the dialogue, Fraunces italic),
+   p.see (the closing question, sans, accent). Bubbles are decoration:
+   <div class="bubbles" aria-hidden="true"> with empty <i> children. */
+.reveal section.water {
+	text-align: center;
+}
+
+.reveal section.water .eyebrow { color: #9fd6d0; margin-bottom: 1.2em; }
+
+.reveal section.water p.fish {
+	font-family: 'Fraunces', Georgia, serif;
+	font-style: italic;
+	font-size: 1.35em;
+	line-height: 1.2;
+	color: #e9f7f4;
+	margin: 0.2em 0;
+	text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
+}
+
+.reveal section.water p.see {
+	font-family: 'Inter', system-ui, sans-serif;
+	font-weight: 600;
+	font-size: 0.9em;
+	color: var(--ts-accent);
+	margin-top: 1.4em;
+}
+
+.reveal section.water .bubbles {
+	/* fixed, not absolute: inside reveal's transformed .slides it covers the
+	   whole slide without adding to the section's height */
+	position: fixed;
+	inset: 0;
+	overflow: hidden;
+	pointer-events: none;
+	z-index: -1;
+}
+
+.reveal section.water .bubbles i {
+	position: absolute;
+	bottom: -60px;
+	width: 18px;
+	height: 18px;
+	border-radius: 50%;
+	border: 2px solid rgba(220, 255, 250, 0.6);
+	background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.06) 60%);
+	animation: water-rise 9s linear infinite;
+}
+
+.reveal section.water .bubbles i:nth-child(1)  { left: 6%;  animation-delay: 0s;   transform: scale(0.8); }
+.reveal section.water .bubbles i:nth-child(2)  { left: 15%; animation-delay: 3.2s; width: 30px; height: 30px; animation-duration: 11s; }
+.reveal section.water .bubbles i:nth-child(3)  { left: 27%; animation-delay: 1.4s; width: 12px; height: 12px; }
+.reveal section.water .bubbles i:nth-child(4)  { left: 38%; animation-delay: 6s;   width: 22px; height: 22px; animation-duration: 12s; }
+.reveal section.water .bubbles i:nth-child(5)  { left: 52%; animation-delay: 2.1s; width: 10px; height: 10px; animation-duration: 7s; }
+.reveal section.water .bubbles i:nth-child(6)  { left: 63%; animation-delay: 4.6s; width: 26px; height: 26px; }
+.reveal section.water .bubbles i:nth-child(7)  { left: 74%; animation-delay: 0.8s; width: 14px; height: 14px; animation-duration: 8s; }
+.reveal section.water .bubbles i:nth-child(8)  { left: 84%; animation-delay: 5.3s; width: 34px; height: 34px; animation-duration: 13s; }
+.reveal section.water .bubbles i:nth-child(9)  { left: 92%; animation-delay: 2.7s; width: 16px; height: 16px; }
+.reveal section.water .bubbles i:nth-child(10) { left: 46%; animation-delay: 7.5s; width: 20px; height: 20px; animation-duration: 10s; }
+
+@keyframes water-rise {
+	0%   { transform: translate(0, 0); opacity: 0; }
+	10%  { opacity: 1; }
+	50%  { transform: translate(14px, -420px); }
+	100% { transform: translate(-10px, -760px); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.reveal section.water .bubbles i { animation: none; display: none; }
+}

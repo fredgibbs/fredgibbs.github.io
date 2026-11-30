@@ -92,6 +92,21 @@
 	flex-shrink: 1;
 }
 
+/* Side by side: an image-review deck's pair with no caption, both pictures
+   as large as the slide allows, just before the explainer that shrinks them
+   to make room for text. Narrow gap, each picture up to half the width. */
+.reveal section.image-slide.side-by-side figure.pair .pair-images {
+	gap: 14px;
+}
+
+/* A pixel cap, not 100%: the percentage has no definite height to resolve
+   against here, and tall portraits ran off the bottom of the slide. */
+.reveal section.image-slide.side-by-side figure.pair .pair-images img {
+	max-width: calc(50% - 7px);
+	max-height: 650px;
+	object-fit: contain;
+}
+
 .reveal section.image-slide figure.pair figcaption {
 	text-align: center;
 	max-width: 92%;
@@ -405,6 +420,8 @@
  * write it as an alt text and keep it off-screen, not merely invisible.
  * `.credit` is the license line — CC BY and CC BY-SA require attribution on
  * the slide, so it stays even where the caption has gone to the notes slide.
+ * An image-review deck uses `.caption` instead (below), and moves the
+ * attribution to a closing `ul.credits` slide.
  */
 /* `padding: 0` undoes reveal's own `padding: 20px 0` on a direct-child
    section, which otherwise puts the credit's anchor 20px below the screen.
@@ -459,4 +476,31 @@
 	font-style: italic;
 	text-transform: none;
 	letter-spacing: 0.02em;
+}
+
+/* The caption on a full-bleed slide in an image-review deck, in place of
+   `.credit`: what the picture is (maker, title, date) and nothing about where
+   it is held or how it is licensed. That goes on the deck's closing
+   image-credits slide (`ul.credits`), which carries the attribution CC BY and
+   BY-SA require. It spans the whole slide on the same dark plate as `.credit`,
+   set in caption style; the right padding clears reveal's nav arrows. Titles
+   inside it set roman against the italic. */
+.reveal section.image-slide.bleed .caption {
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	margin: 0;
+	padding: 0.5em 6em 0.55em 1.1em;
+	font-family: 'Fraunces', Georgia, serif;
+	font-style: italic;
+	font-size: 0.4em;
+	line-height: 1.35;
+	color: var(--ts-text);
+	background: rgba(13, 20, 18, 0.86);
+}
+
+.reveal section.image-slide.bleed .caption em,
+.reveal section.image-slide.bleed .caption i {
+	font-style: normal;
 }

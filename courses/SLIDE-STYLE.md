@@ -288,6 +288,64 @@ the arc, the take home and what comes next. Ask new questions that test old
 claims against later weeks; never re-ask a week's question. On a review slide
 (`.quote`, one block, `.takehome`) the question is the last fragment.
 
+**An image-review deck** is a review deck built on pictures, for a session
+where the room talks more about a picture than about a quotation. Model:
+`making-history/slides/course-review`. Each stretch, or "fight," is two
+full-bleed slides (`section.image-slide.bleed`), then a side-by-side slide
+(`section.image-slide.side-by-side` holding a captionless `figure.pair`: both
+pictures as large as the slide allows, so the room compares them before any
+text arrives), then one image-review slide, which fades in and shrinks them:
+the eyebrow names the concept the fight is about ("History from below,"
+"Silences in the archive"), the headline is the topic in a few words, and a
+`<div class="with-figure wide compact large review">` holds the picture, with
+no caption, beside the `.question`, one `.reveal-block.compare` and the
+`.takehome`. **No week numbers and no "Fight 1"** in eyebrows, arc cards or
+`.compare` labels: the concepts run through the whole course, so label a
+fight by its concept and a compare block by its writer ("Compare ·
+Thompson"). Here the question comes **first**, not last as on an ordinary
+review slide, so the room answers before the slide does. Pair a seen picture
+with a new one where you can. The arc is a `.cards.four` grid of the fights
+(up to eight; `.cards.nine` for nine, three rows of three),
+and the take home, closing and "what comes next" follow as usual. Its title
+slide asks one provocative question under the headline and does not list the
+fights: the deck reveals them one at a time. A slide
+that is only an image to look at, like a portrait grid, needs no image-review
+slide after it.
+
+- **Full-bleed captions span the slide and name no source.** Each bleed
+  carries a one-line `.caption` (not `.credit`): maker, title, date, in
+  caption style across the whole bottom of the slide. It never says where the
+  picture is held or how it is licensed. If the plate would cover something you made (the last
+  row of a composite), leave a clear band at the bottom of the image.
+- **Credits go on the last slides.** Close the deck with an image-credits
+  slide (`ul.credits`, two columns, or `.three` for a long list), one item per
+  picture in deck order: maker and title, where it is held, the license, and
+  a link to the original digital source, preferring the holding institution's
+  record and otherwise the Commons file page. Portraits in a composite get a
+  second credits slide. This slide is where CC BY and BY-SA attribution lives
+  in this deck type, so every such picture has to be on it, with "resized" or
+  "cropped" noted where true.
+- **A run of single pictures, not a pair,** when the point is a range rather
+  than a contrast (model: "Uses of history" in `course-review`). Three or four
+  full-bleed slides, one use or idea each, then one image-review slide with
+  the pictures as a 2x2 `.four-up` grid (each contained in a fixed cell, never
+  cropped). No side-by-side slide. The question names the items in grid order.
+- **The image-review slide has no caption.** The pictures take all the room
+  a readable text column leaves: an image column up to 500px wide and 490px
+  tall, which keeps the text column near 430px. What a caption would have
+  said goes in the speaker notes (`<aside class="notes">`).
+- **A pair on the image-review slide: landscapes stack, portraits sit side
+  by side.** Two landscape pictures (wider than tall, square ones included) go
+  in `<div class="two-up stack">`, one above the other at the column's full
+  width. Two portraits, or a portrait with a landscape, go side by side in
+  plain `.two-up`. Confirm by screenshot.
+
+The one exception to "Don't comment on the course": an image-review deck may
+open with a short critique of the syllabus itself (who is on it, when the
+readings were written), so the room remembers that the course is one person's
+version. Keep it to two or three slides and in the deck's register. Use "I" for
+the instructor's choices, as `schedule.md` does.
+
 **Skip orientation furniture.** A transition needs a sentence, not a diagram.
 Don't draw an axis you are not going to scale: evenly spaced dates promise a
 proportion they don't deliver, so use a `.parallel` or `.cards` instead.
@@ -334,7 +392,8 @@ note and credit and `<i>` is for titles.
 
 **Write the caption for yourself:** what the picture is, plus one point, in
 words you can elaborate aloud. Two lines and a credit, and the credit always
-stays. Translate a foreign-language title the first time it is shown,
+stays. The one exception is an image-review deck, which moves every credit to
+its closing credits slide (see "An image-review deck"). Translate a foreign-language title the first time it is shown,
 preferring the literal rendering.
 
 **One image per slide,** with four exceptions:
@@ -411,7 +470,8 @@ standalone `.html` decks are not the model.
 **Free licenses first:** public domain, CC0, CC BY, BY-SA or BY-NC, checked on
 the file page. Commons is the first place to look, not the only one. BY and
 BY-SA need attribution in the caption; BY-NC also needs a non-commercial note.
-Never strip a credit.
+Never strip a credit. (An image-review deck moves its credits to the closing
+credits slide rather than stripping them.)
 
 **Fair use is a fallback with a named reason.** Use it only after looking,
 prefer an institutional source to a stock agency, and keep the copy small.
@@ -472,7 +532,8 @@ Model: `~/Dropbox/courses/making-history/.research-packets/popkin-ch-4.ocr.txt`.
 4. **By eye, every slide and every fragment.** Does each slide match a slide
    type: title, throughline, framing, quote slide, cards, image, image notes,
    explainer, discussion, arc, take home? A slide that fits none is made to
-   fit, or its type is added here with the reason. Does each line sit at its
+   fit, or its type is added here with the reason. (Image review was added
+   for `course-review`; see "An image-review deck.") Does each line sit at its
    level? Do two writers share a slide in a hierarchy? Is anything clipped?
    Fix it on the slide, not in the theme.
 5. **A fresh-context review, required.** An agent with no memory of the

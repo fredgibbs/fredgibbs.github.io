@@ -567,6 +567,8 @@ This week's [reading refraction](reading-refractions) is due by midnight on Canv
 ### 16.1: Course Wrap Up
 So, what have we done exactly? This class has been a story about history. What other stories might it have told?
 
+<!-- - [Course Themes Slides](slides/course-review/) -->
+
 #### Final Discussion
 - What does it mean to "make history"?
 - Has your understanding of history changed? How?
