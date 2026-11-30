@@ -291,26 +291,23 @@ claims against later weeks; never re-ask a week's question. On a review slide
 **An image-review deck** is a review deck built on pictures, for a session
 where the room talks more about a picture than about a quotation. Model:
 `making-history/slides/course-review`. Each stretch, or "fight," is two
-full-bleed slides (`section.image-slide.bleed`), then a side-by-side slide
-(`section.image-slide.side-by-side` holding a captionless `figure.pair`: both
-pictures as large as the slide allows, so the room compares them before any
-text arrives), then one image-review slide, which fades in and shrinks them:
-the eyebrow names the concept the fight is about ("History from below,"
-"Silences in the archive"), the headline is the topic in a few words, and a
-`<div class="with-figure wide compact large review">` holds the picture, with
-no caption, beside the `.question`, one `.reveal-block.compare` and the
-`.takehome`. **No week numbers and no "Fight 1"** in eyebrows, arc cards or
-`.compare` labels: the concepts run through the whole course, so label a
-fight by its concept and a compare block by its writer ("Compare ·
-Thompson"). Here the question comes **first**, not last as on an ordinary
-review slide, so the room answers before the slide does. Pair a seen picture
+pictures, and each picture gets two slides: a full-bleed slide
+(`section.image-slide.bleed`), then an `.image-notes` explainer that fades in
+with the picture small at the left and **at most three bullets** on what it
+should recall from the course: the concept, the reading, a quotation already
+cited in an earlier deck. The two pictures are not compared on a slide; showing
+them one after the other is the comparison. The discussion question goes in
+the second explainer's speaker notes. **No week numbers and no "Fight 1"** in the arc cards
+or the bullets: the concepts run through the whole course, so name a fight by
+its concept and a reading by its writer. Pair a seen picture
 with a new one where you can. The arc is a `.cards.four` grid of the fights
 (up to eight; `.cards.nine` for nine, three rows of three),
 and the take home, closing and "what comes next" follow as usual. Its title
 slide asks one provocative question under the headline and does not list the
 fights: the deck reveals them one at a time. A slide
-that is only an image to look at, like a portrait grid, needs no image-review
-slide after it.
+that is only an image to look at, like a portrait grid, needs no explainer
+after it. Give a tall picture `.image-notes.portrait` so it stays on the
+slide.
 
 - **Full-bleed captions span the slide and name no source.** Each bleed
   carries a one-line `.caption` (not `.credit`): maker, title, date, in
@@ -327,18 +324,11 @@ slide after it.
   "cropped" noted where true.
 - **A run of single pictures, not a pair,** when the point is a range rather
   than a contrast (model: "Uses of history" in `course-review`). Three or four
-  full-bleed slides, one use or idea each, then one image-review slide with
-  the pictures as a 2x2 `.four-up` grid (each contained in a fixed cell, never
-  cropped). No side-by-side slide. The question names the items in grid order.
-- **The image-review slide has no caption.** The pictures take all the room
-  a readable text column leaves: an image column up to 500px wide and 490px
-  tall, which keeps the text column near 430px. What a caption would have
-  said goes in the speaker notes (`<aside class="notes">`).
-- **A pair on the image-review slide: landscapes stack, portraits sit side
-  by side.** Two landscape pictures (wider than tall, square ones included) go
-  in `<div class="two-up stack">`, one above the other at the column's full
-  width. Two portraits, or a portrait with a landscape, go side by side in
-  plain `.two-up`. Confirm by screenshot.
+  pictures, one use or idea each, each with its own bleed and explainer. The
+  question about the whole run goes in the last explainer's speaker notes.
+- **The explainer has no caption, eyebrow or headline.** The bleed before it
+  already named the picture; what a caption would add goes in the speaker
+  notes (`<aside class="notes">`).
 
 The one exception to "Don't comment on the course": an image-review deck may
 open with a short critique of the syllabus itself (who is on it, when the

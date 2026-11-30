@@ -22,12 +22,33 @@ and `.cards.four` rules in `assets/css/reveal-lecture-theme.css`.
   "Readings on AI and History" are not itemized there and are left out. Green
   and Troup is dated 1999 (first edition), the Smithsonian menu piece 2011, and
   "Why Study History?" 2026.
-- **Fight 4 compares within one week** (Anderson and Chatterjee, both 9.1), where
-  the review rule asks for a later week. Chatterjee's Bengal school passage is
-  the reason to keep it. A Week 15 alternative for the compare block is
-  Siskind's subtitle, "A Ritual of American Nationality," set beside the Pledge.
+- **Bullets that go a step past the old slides.** Every fact and quotation on
+  the explainers comes from the earlier review slides and notes, but a few
+  bullets add a gloss of their own: the Pledge "said in classrooms across the
+  country," Hodgin Hall in 1904 "a new building for a new university, and it
+  looks it," and David's oath "the lesson needed a scene, so he made one."
+  Cut any that say more than you want to.
 
 ## Decisions
+
+- **One explainer per picture; no pair slides (author's request,
+  2026-11-30).** The side-by-side slides and the two-picture (and four-up)
+  image-review slides are gone. Each bleed is followed by its own
+  `.image-notes` slide with at most three bullets on what the picture should
+  recall from the course; the pair is not compared on a slide. Each pair's
+  old discussion question is in its second explainer's speaker notes, and
+  the uses-of-history question is in the postcard's. Siskind's subtitle moved
+  to the postcard, which retires the old "Fight 4 compares within one week"
+  note. Tall pictures (Meissonier, *Bharat Mata*, Dunmore, Dunlap, the
+  postcard) use `.image-notes.portrait`, a new rule in
+  `reveal-image-slide.css` that caps them at 600px. The deck is now 53
+  slides. The "Pairs" and "Side-by-side slide" decisions below are
+  superseded.
+
+- **Timeline slide full width (author's request, 2026-11-30).** The readings
+  timeline spans the slide with only the takehome under it, using a one-off
+  `section.chart` rule in `reveal-lecture-theme.css`. The question and the
+  Carr compare moved into the speaker notes.
 
 - **Explainer slides without captions; concepts, not weeks (author's
   requests, 2026-11-28).** The nine image-review slides have no figcaption;

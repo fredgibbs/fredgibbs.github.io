@@ -253,6 +253,14 @@
 	box-shadow: 0 6px 24px rgba(0,0,0,0.45);
 }
 
+/* .image-notes.portrait: a tall picture would run past the bottom of the
+   slide at full column width, so cap its height and let the width follow. */
+.reveal .image-notes.portrait img {
+	width: auto;
+	max-width: 100%;
+	max-height: 600px;
+}
+
 .reveal .image-notes .notes ul {
 	display: block;
 	list-style: none;

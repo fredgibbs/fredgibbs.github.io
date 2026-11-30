@@ -1171,6 +1171,37 @@ html, body, .reveal {
 .reveal .throughline .answer.next .num,
 .reveal .throughline .answer.next p { color: var(--ts-border); }
 
+/* section.chart: a wide chart across the slide with only a .takehome under
+   it (the readings timeline in making-history/slides/course-review). The
+   headline shrinks to the .large size so the picture gets the height. */
+.reveal section.chart .eyebrow { font-size: 0.42em; }
+
+.reveal section.chart .main-point {
+	font-size: 0.78em;
+	margin-bottom: 0.3em;
+}
+
+.reveal section.chart figure {
+	margin: 0;
+}
+
+.reveal section.chart figure img {
+	display: block;
+	width: auto;
+	max-width: 100%;
+	max-height: 392px;
+	margin: 0 auto;
+}
+
+.reveal section.chart .takehome {
+	margin-top: 0.4em;
+}
+
+.reveal section.chart .takehome p {
+	font-size: 0.55em;
+	line-height: 1.25;
+}
+
 /* section.water: the closing "This is water" slide of the course review
    (making-history/slides/course-review). A deep-water gradient set with
    data-background-gradient, bubbles rising behind the text, and the

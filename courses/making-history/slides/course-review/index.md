@@ -1,21 +1,19 @@
 ---
 layout: reveal-lecture
-title: "What the Fight Was About — a course review in eight pairs of pictures"
+title: "Course Review"
 image_slides: true
 ---
 
-<!-- An image-review deck: each fight is two full-bleed pictures with a
-     one-line .caption (no source or license), then both side by side with no
-     text (.image-slide.side-by-side), then one .review slide with
-     both pictures as large as the text column allows (.two-up.stack for two
-     landscapes) and no caption, beside the question, one .compare block and
-     the take-home line. The old caption is in the slide's speaker notes. The syllabus
-     critique opens it; the image credits close it. See "An image-review
-     deck" in courses/SLIDE-STYLE.md. -->
+<!-- An image-review deck: each fight is two pictures, each shown full
+     bleed with a one-line .caption (no source or license) and then explained
+     on its own .image-notes slide: the picture small at the left, at most
+     three bullets on what it should recall from the course. The pair is not
+     compared on a slide; showing them one after the other is enough. The old
+     discussion question is in the second explainer's speaker notes. The
+     syllabus critique opens the deck; the image credits close it. See "An
+     image-review deck" in courses/SLIDE-STYLE.md. -->
 
 <!-- ========== TITLE ========== -->
-<!-- No list of the fights: the deck reveals them one at a time. The
-     question is the one the water slide at the end answers. -->
 <section data-transition="fade" markdown="1">
 Making History • HIST 1105 • Week 16.1 · Review
 {: .eyebrow}
@@ -25,7 +23,7 @@ Making History • HIST 1105 • Week 16.1 · Review
 
 ---
 
-Sixteen weeks of arguments about the past. Today, nine of the fights, in pictures. Watch for what nobody in them is arguing about.
+There are no answers. But what questions might be useful?
 {: .detail}
 </section>
 
@@ -50,36 +48,21 @@ Every author on the reading list, in syllabus order
 
 
 <!-- ========== REVIEW: WHEN THEY WROTE ========== -->
-<section markdown="1">
+<section class="chart" markdown="1">
 This course · the readings
 {: .eyebrow}
 
 ## How much history did we cover?
 {: .main-point}
 
-<div class="with-figure wide compact large review" markdown="1">
 <figure>
 <img src="images/readings-timeline.png" alt="A timeline from 500 BCE to the present with one dot per assigned reading: a few dots spread across two thousand years, then a tall stack of dots after 1950">
 </figure>
-<div class="body" markdown="1">
 
-The syllabus runs from Herodotus to this year. Where do the dots pile up, and where are there none?
-{: .question .fragment data-fragment-index="1"}
-
-<div class="reveal-block compare compact fragment" data-fragment-index="2" markdown="1">
-
-###### Compare · Carr
-{: .label}
-
-"Study the historian before you begin to study the facts" (p. 23).
-</div>
-
-<div class="takehome fragment compact" data-fragment-index="3" markdown="1">
+<div class="takehome fragment" markdown="1">
 It looks like twenty-four centuries. Half the readings date from after 1990, and none from between Marx and Braudel. Mostly we read recent historians about old ones.
 </div>
-</div>
-</div>
-<aside class="notes">One dot per assigned work, by the year it was written. Gold are primary sources, green are overviews. Ten of forty-two are from before 1800, three from 1800 to 1949, twenty-nine from after 1950, twenty since 1990. Nothing between Marx (1848) and Braudel (1958). Carr's line is Penguin p. 23.</aside>
+<aside class="notes">Ask: the syllabus runs from Herodotus to this year. Where do the dots pile up, and where are there none? Then Carr: "Study the historian before you begin to study the facts" (Penguin p. 23). One dot per assigned work, by the year it was written. Gold are primary sources, green are overviews. Ten of forty-two are from before 1800, three from 1800 to 1949, twenty-nine from after 1950, twenty since 1990. Nothing between Marx (1848) and Braudel (1958).</aside>
 </section>
 
 
@@ -104,6 +87,18 @@ Roger Fenton, *The Valley of the Shadow of Death*, Crimea, 23 April 1855
 
 </section>
 
+<section data-transition="fade" markdown="1">
+<div class="image-notes" markdown="1">
+<img src="images/fenton-valley-balls-on-1855.jpg" alt="Fenton's ravine with cannonballs on the road">
+<div class="notes" markdown="1">
+
+- **Two exposures, one spot, one day.** Fenton photographed this ravine twice on 23 April 1855, and someone moved the cannonballs between the shots.
+- **Which came first is a fact.** Errol Morris went to the site in 2007 and still could not settle the order from the light.
+- **Jenkins** welcomed doubt about “the variable facticity of facts” (p. 79). A photograph looks like the plainest fact there is.
+</div>
+</div>
+</section>
+
 <section class="image-slide bleed"
  data-background-image="images/fenton-valley-balls-off-1855.jpg"
  data-background-size="contain"
@@ -117,50 +112,18 @@ The same view, the same day
 
 </section>
 
-<!-- Both pictures at full size before the explainer shrinks them. -->
-<section class="image-slide side-by-side" data-background-color="#0d1412">
-<figure class="pair">
-<div class="pair-images">
-<img src="images/fenton-valley-balls-on-1855.jpg" alt="Fenton's ravine with cannonballs on the road">
-<img src="images/fenton-valley-balls-off-1855.jpg" alt="Fenton's ravine with the road clear">
-</div>
-</figure>
-</section>
-
 <section data-transition="fade" markdown="1">
-Historical fact
-{: .eyebrow}
-
-## Which came first
-{: .main-point}
-
-<div class="with-figure wide compact large review" markdown="1">
-<figure>
-<div class="two-up stack">
-<img src="images/fenton-valley-balls-on-1855.jpg" alt="Fenton's ravine with cannonballs on the road">
+<div class="image-notes" markdown="1">
 <img src="images/fenton-valley-balls-off-1855.jpg" alt="Fenton's ravine with the road clear">
-</div>
-</figure>
-<div class="body" markdown="1">
+<div class="notes" markdown="1">
 
-Someone moved the cannonballs between these two exposures. Which way, and would knowing tell you what the photograph means?
-{: .question .fragment data-fragment-index="1"}
-
-<div class="reveal-block compare compact fragment" data-fragment-index="2" markdown="1">
-
-###### Compare · Jenkins
-{: .label}
-
-Jenkins welcomed doubt about "the variable facticity of facts" (p. 79).
-</div>
-
-<div class="takehome fragment compact" data-fragment-index="3" markdown="1">
-Five small rocks settled it: they sit lower in the road shot, so it came second. The fact is fixed. Whether it makes Fenton a faker is still the argument.
+- **Five small rocks settled it.** An optical engineer, Dennis Purcell, saw that rocks on the left slope sit lower in the cannonball shot, as if kicked downhill. This clear road came first.
+- **The fact is fixed; the meaning isn't.** Someone put the cannonballs on the road. Whether that makes Fenton a faker is still the argument.
 </div>
 </div>
-</div>
-<aside class="notes">Roger Fenton, Crimean War, 23 April 1855: two exposures from the same spot on the same day. Errol Morris went to the site in 2007 and could not fix the order from the light. An optical engineer, Dennis Purcell, noticed that five small rocks on the left slope sit lower in the picture with the cannonballs on the road, as if kicked downhill, so the clear road came first and the cannonballs were put on it.</aside>
+<aside class="notes">Someone moved the cannonballs between these two exposures. Which way, and would knowing tell you what the photograph means?</aside>
 </section>
+
 
 
 <!-- ================================================================ -->
@@ -180,6 +143,17 @@ Sir John Gilbert, *Men of Science Living in 1807–8*
 
 </section>
 
+<section data-transition="fade" markdown="1">
+<div class="image-notes" markdown="1">
+<img src="images/gilbert-men-of-science.jpg" alt="Gilbert's drawing of nearly fifty men of science in a library">
+<div class="notes" markdown="1">
+
+- **Nearly fifty great men in one room.** Gilbert imagines Britain's men of science of 1807–8 gathered in a single library.
+- **History as a list of names.** Science here is the work of famous individuals, the kind of history that history from below set out to correct.
+</div>
+</div>
+</section>
+
 <section class="image-slide bleed"
  data-background-image="images/harvard-computers-1890.jpg"
  data-background-size="contain"
@@ -193,50 +167,19 @@ The women computers of the Harvard College Observatory, about 1891
 
 </section>
 
-<!-- Both pictures at full size before the explainer shrinks them. -->
-<section class="image-slide side-by-side" data-background-color="#0d1412">
-<figure class="pair">
-<div class="pair-images">
-<img src="images/gilbert-men-of-science.jpg" alt="Gilbert's drawing of nearly fifty men of science in a library">
-<img src="images/harvard-computers-1890.jpg" alt="The Harvard computers at their desks">
-</div>
-</figure>
-</section>
-
 <section data-transition="fade" markdown="1">
-History from below
-{: .eyebrow}
-
-## Who did the work
-{: .main-point}
-
-<div class="with-figure wide compact large review" markdown="1">
-<figure>
-<div class="two-up stack">
-<img src="images/gilbert-men-of-science.jpg" alt="Gilbert's drawing of nearly fifty men of science in a library">
+<div class="image-notes" markdown="1">
 <img src="images/harvard-computers-1890.jpg" alt="The Harvard computers at their desks">
-</div>
-</figure>
-<div class="body" markdown="1">
+<div class="notes" markdown="1">
 
-Both pictures show how science got done. Which one would a history from below start from, and what would it want to know?
-{: .question .fragment data-fragment-index="1"}
-
-<div class="reveal-block compare compact fragment" data-fragment-index="2" markdown="1">
-
-###### Compare · Thompson
-{: .label}
-
-Thompson set out to rescue the stockinger and the cropper "from the enormous condescension of posterity" (p. 12).
-</div>
-
-<div class="takehome fragment compact" data-fragment-index="3" markdown="1">
-The great men's science rested on counting that went uncredited. A history from below starts in the second room and asks who was paid what.
+- **The counting behind the science.** The Harvard computers produced the observatory's numbers, for far less pay than men.
+- **Thompson** set out to rescue the stockinger and the cropper “from the enormous condescension of posterity” (p. 12).
+- **A history from below starts in this room** and asks who was paid what.
 </div>
 </div>
-</div>
-<aside class="notes">Gilbert imagines nearly fifty British men of science in one library. The Harvard computers produced the observatory's numbers, for far less pay than men.</aside>
+<aside class="notes">Both pictures show how science got done. Which one would a history from below start from, and what would it want to know?</aside>
 </section>
+
 
 
 <!-- ================================================================ -->
@@ -256,6 +199,18 @@ Ernest Meissonier, *La Barricade, rue de la Mortellerie, juin 1848*, 1849
 
 </section>
 
+<section data-transition="fade" markdown="1">
+<div class="image-notes portrait" markdown="1">
+<img src="images/barricade-meissonier-1849.jpg" alt="Meissonier's dead insurgents among the paving stones">
+<div class="notes" markdown="1">
+
+- **Painted by a witness.** Meissonier, a captain in the National Guard artillery, saw the June rising in Paris in 1848 and painted its dead.
+- **He renamed it.** He judged it too recent for the 1849 Salon and showed it in 1850 as *Souvenir de guerre civile*, a memory of civil war.
+- **A memorial picks a lesson.** This one remembers the cost.
+</div>
+</div>
+</section>
+
 <section class="image-slide bleed"
  data-background-image="images/barricade-vernet-1848.jpg"
  data-background-size="contain"
@@ -269,50 +224,19 @@ Horace Vernet, *Barricade dans la rue Soufflot, le 24 juin 1848*, about 1848–5
 
 </section>
 
-<!-- Both pictures at full size before the explainer shrinks them. -->
-<section class="image-slide side-by-side" data-background-color="#0d1412">
-<figure class="pair">
-<div class="pair-images">
-<img src="images/barricade-meissonier-1849.jpg" alt="Meissonier's dead insurgents among the paving stones">
-<img src="images/barricade-vernet-1848.jpg" alt="Vernet's bayonet charge against the barricade">
-</div>
-</figure>
-</section>
-
 <section data-transition="fade" markdown="1">
-Historical representation
-{: .eyebrow}
-
-## Which June to remember
-{: .main-point}
-
-<div class="with-figure wide compact large review" markdown="1">
-<figure>
-<div class="two-up">
-<img src="images/barricade-meissonier-1849.jpg" alt="Meissonier's dead insurgents among the paving stones">
+<div class="image-notes" markdown="1">
 <img src="images/barricade-vernet-1848.jpg" alt="Vernet's bayonet charge against the barricade">
-</div>
-</figure>
-<div class="body" markdown="1">
+<div class="notes" markdown="1">
 
-Two paintings of the same rising. What lesson does each want remembered?
-{: .question .fragment data-fragment-index="1"}
-
-<div class="reveal-block compare compact fragment" data-fragment-index="2" markdown="1">
-
-###### Compare · Loewen
-{: .label}
-
-"Memorials, in particular, declare what is worth dying for, which turns out to be mostly the state, in war" (p. 14).
-</div>
-
-<div class="takehome fragment compact" data-fragment-index="3" markdown="1">
-Vernet remembers order restored and leaves out the army's guns. Meissonier remembers the cost, and retitled his "memory of civil war." Each picks a lesson.
+- **The same June, from the other side.** Vernet, the army's painter and a partisan of Cavaignac, who put the rising down, painted a bayonet charge.
+- **What he left out.** The fighting did not look like this, and the artillery turned on the Panthéon is missing.
+- **Loewen:** “Memorials, in particular, declare what is worth dying for, which turns out to be mostly the state, in war” (p. 14).
 </div>
 </div>
-</div>
-<aside class="notes">The June rising in Paris, 1848, painted twice. Meissonier, a captain in the National Guard artillery, saw what he painted; he judged it too recent for the 1849 Salon and showed it in 1850 as Souvenir de guerre civile. Vernet, the army's painter and a partisan of Cavaignac, who put the rising down, painted a bayonet charge the fighting did not look like, and left out the artillery turned on the Panthéon.</aside>
+<aside class="notes">Two paintings of the same rising. What lesson does each want remembered?</aside>
 </section>
+
 
 
 <!-- ================================================================ -->
@@ -332,6 +256,17 @@ Charles Thévenin, *La Fête de la Fédération*, 14 July 1790, painted 1792
 
 </section>
 
+<section data-transition="fade" markdown="1">
+<div class="image-notes" markdown="1">
+<img src="images/fete-federation-1790.jpg" alt="Thévenin's Festival of the Federation">
+<div class="notes" markdown="1">
+
+- **A nation swears an oath.** On 14 July 1790 a vast crowd swears loyalty to the nation, painted two years later.
+- **The revolution everyone remembers.** Asked to finish “In 1791, a great revolution began in …”, language models from 2019 and 2025 both answered France.
+</div>
+</div>
+</section>
+
 <section class="image-slide bleed"
  data-background-image="images/incendie-plaine-du-cap-1791.jpg"
  data-background-size="contain"
@@ -345,50 +280,19 @@ A dark hand-colored print of a town and harbor at night, seen from a hill: acros
 
 </section>
 
-<!-- Both pictures at full size before the explainer shrinks them. -->
-<section class="image-slide side-by-side" data-background-color="#0d1412">
-<figure class="pair">
-<div class="pair-images">
-<img src="images/fete-federation-1790.jpg" alt="Thévenin's Festival of the Federation">
-<img src="images/incendie-plaine-du-cap-1791.jpg" alt="The plantations of the plain of Cap-Français burning at night">
-</div>
-</figure>
-</section>
-
 <section data-transition="fade" markdown="1">
-Silences in the archive
-{: .eyebrow}
-
-## The unthinkable revolution
-{: .main-point}
-
-<div class="with-figure wide compact large review" markdown="1">
-<figure>
-<div class="two-up stack">
-<img src="images/fete-federation-1790.jpg" alt="Thévenin's Festival of the Federation">
+<div class="image-notes" markdown="1">
 <img src="images/incendie-plaine-du-cap-1791.jpg" alt="The plantations of the plain of Cap-Français burning at night">
-</div>
-</figure>
-<div class="body" markdown="1">
+<div class="notes" markdown="1">
 
-Trouillot calls the Haitian Revolution "unthinkable as it happened" (p. 27). Where can you see that in the second picture?
-{: .question .fragment data-fragment-index="1"}
-
-<div class="reveal-block compare compact fragment" data-fragment-index="2" markdown="1">
-
-###### Compare · Language models
-{: .label}
-
-Asked to finish "In 1791, a great revolution began in …", language models from 2019 and 2025 both answered France.
-</div>
-
-<div class="takehome fragment compact" data-fragment-index="3" markdown="1">
-The silence begins in the source: the rising is drawn without the people who made it. Two centuries of sources like this help explain the models' answer.
+- **Unthinkable as it happened.** Trouillot's phrase for the Haitian Revolution (p. 27). In August 1791 the plain of Saint-Domingue burns.
+- **The silence begins in the source.** The print's key names plantations and patrols, and no one who set the fires.
+- **Two centuries of sources like this** help explain why the models answered France.
 </div>
 </div>
-</div>
-<aside class="notes">Both belong to the same Paris museum. In July 1790 a crowd swears to the nation. In August 1791, in Saint-Domingue, the plain burns; the print's key names plantations and patrols, and no one who set the fires.</aside>
+<aside class="notes">Trouillot calls the Haitian Revolution “unthinkable as it happened” (p. 27). Where can you see that in this picture? Both pictures belong to the same Paris museum.</aside>
 </section>
+
 
 
 <!-- ================================================================ -->
@@ -408,6 +312,17 @@ Frances Benjamin Johnston, saluting the flag at the Whittier Primary School, Ham
 
 </section>
 
+<section data-transition="fade" markdown="1">
+<div class="image-notes" markdown="1">
+<img src="images/pledge-whittier-1899.jpg" alt="Schoolchildren saluting the flag at Hampton">
+<div class="notes" markdown="1">
+
+- **A ritual for schoolchildren.** Children at Hampton salute the flag with the Pledge, written for schoolchildren in 1892.
+- **Anderson's nation** is imagined through print and shared ritual: the same words, said in classrooms across the country.
+</div>
+</div>
+</section>
+
 <section class="image-slide bleed"
  data-background-image="images/bharat-mata-1905.jpg"
  data-background-size="contain"
@@ -421,50 +336,19 @@ Abanindranath Tagore, *Bharat Mata* ("Mother India"), first titled *Banga Mata* 
 
 </section>
 
-<!-- Both pictures at full size before the explainer shrinks them. -->
-<section class="image-slide side-by-side" data-background-color="#0d1412">
-<figure class="pair">
-<div class="pair-images">
-<img src="images/pledge-whittier-1899.jpg" alt="Schoolchildren saluting the flag at Hampton">
-<img src="images/bharat-mata-1905.jpg" alt="Abanindranath Tagore's Bharat Mata">
-</div>
-</figure>
-</section>
-
 <section data-transition="fade" markdown="1">
-Imagined communities
-{: .eyebrow}
-
-## Whose nation
-{: .main-point}
-
-<div class="with-figure wide compact large review" markdown="1">
-<figure>
-<div class="two-up">
-<img src="images/pledge-whittier-1899.jpg" alt="Schoolchildren saluting the flag at Hampton">
+<div class="image-notes portrait" markdown="1">
 <img src="images/bharat-mata-1905.jpg" alt="Abanindranath Tagore's Bharat Mata">
-</div>
-</figure>
-<div class="body" markdown="1">
+<div class="notes" markdown="1">
 
-Anderson's nation is imagined through print and shared ritual. Which picture fits his model, and what is the other doing that his model misses?
-{: .question .fragment data-fragment-index="1"}
-
-<div class="reveal-block compare compact fragment" data-fragment-index="2" markdown="1">
-
-###### Compare · Chatterjee
-{: .label}
-
-Chatterjee: the Bengal school wanted "an art that would be modern and at the same time recognizably Indian" (p. 220).
-</div>
-
-<div class="takehome fragment compact" data-fragment-index="3" markdown="1">
-Chatterjee's inner domain in paint: a nation modern and deliberately not Western, claimed in art decades before Indians held the state.
+- **Mother Bengal, then Mother India.** Abanindranath Tagore, the leading painter of the Bengal school, paints the nation holding a book, rice, cloth and prayer beads.
+- **Chatterjee:** the Bengal school wanted “an art that would be modern and at the same time recognizably Indian” (p. 220).
+- **The inner domain.** A nation claimed in art decades before Indians held the state, which Anderson's model misses.
 </div>
 </div>
-</div>
-<aside class="notes">Children at Hampton salute the flag with the Pledge, written for schoolchildren in 1892. Abanindranath Tagore, the leading painter of the Bengal school, paints "Mother Bengal," later "Mother India," holding a book, rice, cloth and prayer beads.</aside>
+<aside class="notes">Anderson's nation is imagined through print and shared ritual. Which picture fits his model, and what is this one doing that his model misses?</aside>
 </section>
+
 
 
 <!-- ================================================================ -->
@@ -484,6 +368,17 @@ John Gast, *American Progress*, 1872
 
 </section>
 
+<section data-transition="fade" markdown="1">
+<div class="image-notes" markdown="1">
+<img src="images/gast-american-progress-1872.jpg" alt="Gast's American Progress">
+<div class="notes" markdown="1">
+
+- **History as progress.** Gast paints the settling of the West as light moving west. Voltaire and Kant argued that history has this shape.
+- **Who is driven ahead of it.** Bison and Native people retreat into the dark at the left.
+</div>
+</div>
+</section>
+
 <section class="image-slide bleed"
  data-background-image="images/rothstein-dust-storm-1936.jpg"
  data-background-size="contain"
@@ -497,50 +392,19 @@ Arthur Rothstein, a farmer and his sons in a dust storm, Cimarron County, Oklaho
 
 </section>
 
-<!-- Both pictures at full size before the explainer shrinks them. -->
-<section class="image-slide side-by-side" data-background-color="#0d1412">
-<figure class="pair">
-<div class="pair-images">
-<img src="images/gast-american-progress-1872.jpg" alt="Gast's American Progress">
-<img src="images/rothstein-dust-storm-1936.jpg" alt="Rothstein's farmer and sons in a dust storm">
-</div>
-</figure>
-</section>
-
 <section data-transition="fade" markdown="1">
-Environmental history
-{: .eyebrow}
-
-## Progress or dust
-{: .main-point}
-
-<div class="with-figure wide compact large review" markdown="1">
-<figure>
-<div class="two-up stack">
-<img src="images/gast-american-progress-1872.jpg" alt="Gast's American Progress">
+<div class="image-notes" markdown="1">
 <img src="images/rothstein-dust-storm-1936.jpg" alt="Rothstein's farmer and sons in a dust storm">
-</div>
-</figure>
-<div class="body" markdown="1">
+<div class="notes" markdown="1">
 
-Gast tells history as progress. Who or what is acting in Rothstein's picture that Gast's story has no room for?
-{: .question .fragment data-fragment-index="1"}
-
-<div class="reveal-block compare compact fragment" data-fragment-index="2" markdown="1">
-
-###### Compare · Voltaire and Kant
-{: .label}
-
-Voltaire and Kant argued that history has the shape of progress.
-</div>
-
-<div class="takehome fragment compact" data-fragment-index="3" markdown="1">
-Environmental history adds the actor Gast left out: the land, which answered the plow with dust. People and plains made the Dust Bowl together.
+- **Sixty-four years later,** on the southern plains: a farmer and his sons walk into a dust storm, April 1936.
+- **The land acts too.** Environmental history adds the actor Gast left out: the land, which answered the plow with dust.
+- **People and plains** made the Dust Bowl together.
 </div>
 </div>
-</div>
-<aside class="notes">Gast paints the settling of the West as light moving west, with bison and Native people driven ahead of it, 1872. Rothstein photographs the southern plains sixty-four years later.</aside>
+<aside class="notes">Gast tells history as progress. Who or what is acting in Rothstein's picture that Gast's story has no room for?</aside>
 </section>
+
 
 
 <!-- ================================================================ -->
@@ -560,6 +424,17 @@ A printed nineteenth-century French wall chart with diagrams of brains, rows of 
 
 </section>
 
+<section data-transition="fade" markdown="1">
+<div class="image-notes" markdown="1">
+<img src="images/phrenology-chart-wellcome.jpg" alt="The French phrenology wall chart">
+<div class="notes" markdown="1">
+
+- **A map of the mind.** The chart reads character from the skull, the face and the palm.
+- **Rosenberg:** medicine is “rarely free of cultural constraint, even in matters seemingly technical” (p. xiv).
+</div>
+</div>
+</section>
+
 <section class="image-slide bleed"
  data-background-image="images/fmri-basal-ganglia.jpg"
  data-background-size="contain"
@@ -573,50 +448,19 @@ Basal ganglia activation in a functional MRI study of chronic fatigue syndrome, 
 
 </section>
 
-<!-- Both pictures at full size before the explainer shrinks them. -->
-<section class="image-slide side-by-side" data-background-color="#0d1412">
-<figure class="pair">
-<div class="pair-images">
-<img src="images/phrenology-chart-wellcome.jpg" alt="The French phrenology wall chart">
-<img src="images/fmri-basal-ganglia.jpg" alt="The brain-scan figure">
-</div>
-</figure>
-</section>
-
 <section data-transition="fade" markdown="1">
-Framing disease
-{: .eyebrow}
-
-## Framed and real
-{: .main-point}
-
-<div class="with-figure wide compact large review" markdown="1">
-<figure>
-<div class="two-up stack">
-<img src="images/phrenology-chart-wellcome.jpg" alt="The French phrenology wall chart">
+<div class="image-notes" markdown="1">
 <img src="images/fmri-basal-ganglia.jpg" alt="The brain-scan figure">
-</div>
-</figure>
-<div class="body" markdown="1">
+<div class="notes" markdown="1">
 
-Rosenberg lists chronic fatigue syndrome among diagnoses whose bodily basis "remains unclear" (p. xiv). What is the scan for?
-{: .question .fragment data-fragment-index="1"}
-
-<div class="reveal-block compare compact fragment" data-fragment-index="2" markdown="1">
-
-###### Compare · Rosenberg
-{: .label}
-
-For Rosenberg, medicine is "rarely free of cultural constraint, even in matters seemingly technical" (p. xiv).
-</div>
-
-<div class="takehome fragment compact" data-fragment-index="3" markdown="1">
-A scan can give a disputed diagnosis a body, and with it legitimacy. A disease can be framed and real at once.
+- **Another map of the mind.** A 2014 study compares patients with chronic fatigue syndrome to healthy controls.
+- **A disputed diagnosis.** Rosenberg lists chronic fatigue syndrome among diagnoses whose bodily basis “remains unclear” (p. xiv).
+- **Framed and real.** A scan can give a disputed diagnosis a body, and with it legitimacy.
 </div>
 </div>
-</div>
-<aside class="notes">Two maps of the mind. The French chart reads character from the skull, the face and the palm. The scan is from a 2014 study comparing patients with chronic fatigue syndrome to healthy controls.</aside>
+<aside class="notes">What is the scan for?</aside>
 </section>
+
 
 
 <!-- ================================================================ -->
@@ -636,6 +480,17 @@ Lord Dunmore's proclamation, 7 November 1775
 
 </section>
 
+<section data-transition="fade" markdown="1">
+<div class="image-notes portrait" markdown="1">
+<img src="images/dunmore-proclamation-1775.jpg" alt="Dunmore's proclamation">
+<div class="notes" markdown="1">
+
+- **Freedom for fighting the King.** In November 1775 Virginia's royal governor declared free the enslaved men of rebels who would fight for the King.
+- **The disputed claim.** Hannah-Jones wrote that protecting slavery was one reason colonists fought.
+</div>
+</div>
+</section>
+
 <section class="image-slide bleed"
  data-background-image="images/dunlap-broadside-1776.jpg"
  data-background-size="contain"
@@ -649,50 +504,19 @@ The Dunlap broadside, the first printing of the Declaration of Independence, Jul
 
 </section>
 
-<!-- Both pictures at full size before the explainer shrinks them. -->
-<section class="image-slide side-by-side" data-background-color="#0d1412">
-<figure class="pair">
-<div class="pair-images">
-<img src="images/dunmore-proclamation-1775.jpg" alt="Dunmore's proclamation">
-<img src="images/dunlap-broadside-1776.jpg" alt="The Dunlap broadside of the Declaration">
-</div>
-</figure>
-</section>
-
 <section data-transition="fade" markdown="1">
-The 1619 Project
-{: .eyebrow}
-
-## The disputed claim
-{: .main-point}
-
-<div class="with-figure wide compact large review" markdown="1">
-<figure>
-<div class="two-up">
-<img src="images/dunmore-proclamation-1775.jpg" alt="Dunmore's proclamation">
+<div class="image-notes portrait" markdown="1">
 <img src="images/dunlap-broadside-1776.jpg" alt="The Dunlap broadside of the Declaration">
-</div>
-</figure>
-<div class="body" markdown="1">
+<div class="notes" markdown="1">
 
-Hannah-Jones wrote that protecting slavery was one reason colonists fought. Do these two documents prove it?
-{: .question .fragment data-fragment-index="1"}
-
-<div class="reveal-block compare compact fragment" data-fragment-index="2" markdown="1">
-
-###### Compare · Serwer
-{: .label}
-
-Serwer found the critics "on firm ground" here, though "some southern slave owners likely were fighting the British to preserve slavery."
-</div>
-
-<div class="takehome fragment compact" data-fragment-index="3" markdown="1">
-This was the one claim in the fight that evidence could narrow, and it did. In March 2020 the Times revised the sentence to cover some colonists, not all.
+- **Eight months later,** the Declaration charged the King with exciting “domestic insurrections amongst us.”
+- **Serwer** found the critics “on firm ground” here, though “some southern slave owners likely were fighting the British to preserve slavery.”
+- **Evidence narrowed it.** In March 2020 the *Times* revised the sentence to cover some colonists, not all.
 </div>
 </div>
-</div>
-<aside class="notes">Eight months apart. Virginia's royal governor declared free the enslaved men of rebels who would fight for the King. The Declaration charged the King with exciting "domestic insurrections amongst us."</aside>
+<aside class="notes">Hannah-Jones wrote that protecting slavery was one reason colonists fought. Do these two documents prove it?</aside>
 </section>
+
 
 
 <!-- ================================================================ -->
@@ -712,6 +536,17 @@ Hodgin Hall, University of New Mexico, as printed in 1904
 
 </section>
 
+<section data-transition="fade" markdown="1">
+<div class="image-notes" markdown="1">
+<img src="images/hodgin-hall-1904.jpg" alt="Hodgin Hall in brick, 1904">
+<div class="notes" markdown="1">
+
+- **UNM's first building,** put up in brick in 1892, with steep gables and tall chimneys.
+- **Nothing old about it.** A new building for a new university, and it looks it.
+</div>
+</div>
+</section>
+
 <section class="image-slide bleed"
  data-background-image="images/hodgin-hall-2024.jpg"
  data-background-size="contain"
@@ -725,50 +560,19 @@ Hodgin Hall, 2024
 
 </section>
 
-<!-- Both pictures at full size before the explainer shrinks them. -->
-<section class="image-slide side-by-side" data-background-color="#0d1412">
-<figure class="pair">
-<div class="pair-images">
-<img src="images/hodgin-hall-1904.jpg" alt="Hodgin Hall in brick, 1904">
-<img src="images/hodgin-hall-2024.jpg" alt="Hodgin Hall in Pueblo Revival style, 2024">
-</div>
-</figure>
-</section>
-
 <section data-transition="fade" markdown="1">
-Invented tradition
-{: .eyebrow}
-
-## A borrowed past
-{: .main-point}
-
-<div class="with-figure wide compact large review" markdown="1">
-<figure>
-<div class="two-up stack">
-<img src="images/hodgin-hall-1904.jpg" alt="Hodgin Hall in brick, 1904">
+<div class="image-notes" markdown="1">
 <img src="images/hodgin-hall-2024.jpg" alt="Hodgin Hall in Pueblo Revival style, 2024">
-</div>
-</figure>
-<div class="body" markdown="1">
+<div class="notes" markdown="1">
 
-If you wrote Hodgin Hall's history for Campus History, would the remodel be the building's lie or its most important fact?
-{: .question .fragment data-fragment-index="1"}
-
-<div class="reveal-block compare compact fragment" data-fragment-index="2" markdown="1">
-
-###### Compare · Nations
-{: .label}
-
-New symbols and selective forgetting made recent nations look ancient.
-</div>
-
-<div class="takehome fragment compact" data-fragment-index="3" markdown="1">
-The remodel is evidence. A university not twenty years old chose to look ancient, and took its look from the Pueblo peoples to do it.
+- **Remodeled in 1908.** The university's president, William G. Tight, had it made to look like a pueblo.
+- **Invented tradition.** New symbols and selective forgetting made recent nations look ancient. A university not twenty years old did the same.
+- **The remodel is evidence,** and it took its look from the Pueblo peoples.
 </div>
 </div>
-</div>
-<aside class="notes">UNM's first building, put up in brick in 1892. In 1908 the university's president, William G. Tight, had it remodeled to look like a pueblo.</aside>
+<aside class="notes">If you wrote Hodgin Hall's history for Campus History, would the remodel be the building's lie or its most important fact?</aside>
 </section>
+
 
 
 <!-- ================================================================ -->
@@ -848,8 +652,8 @@ A building, like a nation, can choose how old to look.
 <!-- =============== USES OF HISTORY ================================= -->
 <!-- ================================================================ -->
 
-<!-- Not a pair: four single pictures, one use each, then one review slide
-     with all four in a 2x2 grid (.four-up). No side-by-side slide. Facts:
+<!-- Not a pair: four single pictures, one use each, each with its own
+     explainer; the course-level question is in the last one's notes. Facts:
      David's oath scene is his own invention (Wikipedia, Oath of the
      Horatii); Leutze and 1848 is from Wikipedia's article on the painting,
      not yet checked against the Met; the Vendôme photograph is Carnavalet's
@@ -867,6 +671,17 @@ Jacques-Louis David, *Le Serment des Horaces* ("The Oath of the Horatii"), 1784
 
 </section>
 
+<section data-transition="fade" markdown="1">
+<div class="image-notes" markdown="1">
+<img src="images/david-oath-horatii-1784.jpg" alt="David's Oath of the Horatii">
+<div class="notes" markdown="1">
+
+- **History as a lesson.** David's royal commission turns a story from Livy into a lesson in duty to the state.
+- **The oath is David's invention.** The lesson needed a scene, so he made one.
+</div>
+</div>
+</section>
+
 <section class="image-slide bleed"
  data-background-image="images/leutze-washington-delaware-1851.jpg"
  data-background-size="contain"
@@ -880,6 +695,16 @@ Emanuel Leutze, *Washington Crossing the Delaware*, 1851
 
 </section>
 
+<section data-transition="fade" markdown="1">
+<div class="image-notes" markdown="1">
+<img src="images/leutze-washington-delaware-1851.jpg" alt="Leutze's Washington Crossing the Delaware">
+<div class="notes" markdown="1">
+
+- **History as a rallying cry.** Leutze, a German-American, conceived the picture in Düsseldorf during the revolutions of 1848, reportedly to encourage Europe's liberals.
+</div>
+</div>
+</section>
+
 <section class="image-slide bleed"
  data-background-image="images/vendome-column-fallen-1871.jpg"
  data-background-size="contain"
@@ -891,6 +716,17 @@ A sepia photograph of a Paris square: armed men in uniform and civilians stand a
 Bruno Braquehais, a group beside the fallen Vendôme Column, Paris, May 1871
 {: .caption}
 
+</section>
+
+<section data-transition="fade" markdown="1">
+<div class="image-notes" markdown="1">
+<img src="images/vendome-column-fallen-1871.jpg" alt="The fallen Vendôme Column, 1871">
+<div class="notes" markdown="1">
+
+- **History as demolition.** On 16 May 1871 the Commune pulled down the Vendôme Column, a monument to Napoleon's victories.
+- **And then a photograph.** People posed with the wreck.
+</div>
+</div>
 </section>
 
 <section class="image-slide bleed"
@@ -907,41 +743,18 @@ A brightly colored postcard of a Pilgrim couple in a snowy village, the man carr
 </section>
 
 <section data-transition="fade" markdown="1">
-Uses of history
-{: .eyebrow}
-
-## What history is for
-{: .main-point}
-
-<div class="with-figure wide compact large review" markdown="1">
-<figure>
-<div class="four-up">
-<img src="images/david-oath-horatii-1784.jpg" alt="David's Oath of the Horatii">
-<img src="images/leutze-washington-delaware-1851.jpg" alt="Leutze's Washington Crossing the Delaware">
-<img src="images/vendome-column-fallen-1871.jpg" alt="The fallen Vendôme Column, 1871">
+<div class="image-notes portrait" markdown="1">
 <img src="images/thanksgiving-postcard-1909.jpg" alt="The Pilgrim Thanksgiving postcard">
-</div>
-</figure>
-<div class="body" markdown="1">
+<div class="notes" markdown="1">
 
-A lesson, a rallying cry, a demolition, a greeting card. Which of these is this course?
-{: .question .fragment data-fragment-index="1"}
-
-<div class="reveal-block compare compact fragment" data-fragment-index="2" markdown="1">
-
-###### Compare · Loewen
-{: .label}
-
-Learning from the past "is hardly the only reason for public history. It's not even the primary reason" (p. 13).
-</div>
-
-<div class="takehome fragment compact" data-fragment-index="3" markdown="1">
-Each use picks the past that fits its job. This course's job was to make you see the picking, and that is a use too.
+- **History as a greeting card.** By 1909 the Pilgrims sold postcards. Siskind's subtitle calls Thanksgiving “A Ritual of American Nationality.”
+- **Loewen:** learning from the past “is hardly the only reason for public history. It's not even the primary reason” (p. 13).
+- **Each use picks the past that fits its job.** This course's job was to make you see the picking, and that is a use too.
 </div>
 </div>
-</div>
-<aside class="notes">A lesson: David's royal commission turns a story from Livy into a lesson in duty to the state, and the oath itself is David's invention. A rallying cry: Leutze, a German-American, conceived the picture in Düsseldorf during the revolutions of 1848, reportedly to encourage Europe's liberals. A demolition: on 16 May 1871 the Commune pulled down the Vendôme Column, a monument to Napoleon's victories, and people posed with the wreck. A greeting card: by 1909 the Pilgrims sold postcards.</aside>
+<aside class="notes">A lesson, a rallying cry, a demolition, a greeting card. Which of these is this course?</aside>
 </section>
+
 
 
 <!-- ========== THE TAKE HOME ========== -->
