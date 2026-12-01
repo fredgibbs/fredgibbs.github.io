@@ -933,6 +933,23 @@ The statue of Saddam Hussein pulled down in Firdos Square, Baghdad, 9 April 2003
 
 </section>
 
+<!-- The long shot Maass describes: a television still from above, the
+     statue still standing, a small crowd around it, U.S. armor at the
+     edges, the rest of the square empty. Fair use (author's direction,
+     2026-12-01); source in images/README.md. -->
+<section class="image-slide bleed"
+ data-background-image="images/firdos-square-wide-2003.jpg"
+ data-background-size="contain"
+ data-background-color="#0d1412" markdown="1">
+
+A hazy television still looking down on Firdos Square from high above: the statue still standing at the center of a round plaza, a small knot of people around its base, a few armored vehicles at the edges, and most of the square empty, with the blue-domed mosque beyond
+{: .bleed-alt}
+
+The same square from above, on television, 9 April 2003
+{: .caption}
+
+</section>
+
 <section data-transition="fade" markdown="1">
 <div class="image-notes" markdown="1">
 <img src="images/firdos-square-2003.jpg" alt="The statue of Saddam Hussein falling in Firdos Square">
@@ -1124,6 +1141,7 @@ Image credits · the pictures
 - **Leutze,** *Washington Crossing the Delaware*, 1851 · Metropolitan Museum of Art · CC0 · [Commons](https://commons.wikimedia.org/wiki/File:Washington_Crossing_the_Delaware_MET_DP215410.jpg)
 - **Braquehais,** the fallen Vendôme Column, May 1871 · Musée Carnavalet, PH20148 · CC0 · [Paris Musées](https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/la-commune-de-paris-1871-groupe-devant-les-debris-de-la-colonne-vendome-0)
 - **Firdos Square,** 9 April 2003 · U.S. Department of Defense · public domain · [Commons](https://commons.wikimedia.org/wiki/File:SaddamStatue.jpg)
+- **Firdos Square from above,** television still, 9 April 2003 · as posted by Information Clearing House, April 2003 · fair use · [Wayback](https://web.archive.org/web/2004/http://www.informationclearinghouse.info/article2842.htm)
 - **General Foods,** Jell-O advertisement, *Ladies' Home Journal*, August 1949 · Internet Archive · public domain · [Commons](https://commons.wikimedia.org/wiki/File:Jell_O_jewels_LHJ_Aug_1949.jpg)
 - **John Phelan,** Zimmerman Library, 2010 · CC BY-SA 3.0 · [Commons](https://commons.wikimedia.org/wiki/File:Zimmerman_Library,_UNM,_Albuquerque_NM.jpg)
 - **Zimmerman Library,** west entrance, 1940s?, and aerial view, June 1964 · UNM Center for Southwest Research, UNMA 028, box 66 · [CSWR 3038](https://econtent.unm.edu/digital/collection/ULPhotoImag/id/3038), [3083](https://econtent.unm.edu/digital/collection/ULPhotoImag/id/3083)

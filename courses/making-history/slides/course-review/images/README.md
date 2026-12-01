@@ -113,6 +113,7 @@ request; they are in git history).
 | `vendome-column-fallen-1871.jpg` | Braquehais, May 1871, Musée Carnavalet PH20148 (Paris Musées), 1600px | CC0 |
 | `jello-jewels-1949.jpg` | General Foods, Jell-O advertisement, “Cool, Colorful Jell-O Jewels!”, *Ladies' Home Journal*, August 1949. Commons `Jell_O_jewels_LHJ_Aug_1949.jpg` (from the Internet Archive scan, `ladieshomejourna66julwyet`), 1682×2274 reduced to 1331×1800 at q86. Replaces the 1909 Thanksgiving postcard (2026-12-01) | Public domain (Commons; a 1949 periodical ad, presumably not renewed) |
 | `firdos-square-2003.jpg` | The statue of Saddam Hussein pulled down in Firdos Square, 9 April 2003. **Seen in class** (`purpose-and-progress`, at 1200px); here the full 1700×1072 Commons file `SaddamStatue.jpg` (U.S. DoD, defense.gov igphoto 2001082028), as downloaded. Added 2026-12-01 | Public domain |
+| `firdos-square-wide-2003.jpg` | Television still of Firdos Square from above, 9 April 2003, before the toppling: the statue standing, a small crowd at its base, armor at the edges, the square mostly empty. 800×559, converted from the GIF "Picture 2" (`images/SQ2.gif`) linked from Information Clearing House, "The photographs tell the story" (article2842, April 2003), via the Wayback Machine; broadcaster not given. Chosen over that page's annotated collage, which argues the event was staged, a claim the deck's notes reject after Maass. Added 2026-12-01 | Fair use (author's direction) |
 
 **Added 2026-12-01, the Zimmerman close:**
 
