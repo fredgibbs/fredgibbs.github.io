@@ -1,32 +1,34 @@
 # Images: course-review
 
-Nineteen files. Fifteen are reused from earlier Making History decks, copied
-here unchanged; their source rows are in that deck's `images/README.md`, named
-in the "From" column. Two are new downloads, and two were made for this deck.
+The first table's rows are the fights and the opening; the later tables add
+the uses of history, the water slide and the Zimmerman close. Reused files are
+copied unchanged from earlier Making History decks; their source rows are in
+that deck's `images/README.md`, named in the "From" column. The Dunmore,
+Dunlap, David and 1938 Zimmerman files were removed on 2026-12-01 (author's
+request; they are in git history).
 
 | File | What it is | From / source | License |
 |---|---|---|---|
-| `portrait-sheet.jpg` | Grid of all 44 authors on `schedule.md`, in order of first appearance, grayscale, with the year of the reading; Troup and Siskind are initials tiles (see Notes). A 70px clear band at the bottom keeps the caption plate off the last row | Made for this deck by `_diagram-scripts/syllabus_images.py` from the portrait files in the earlier decks and in `_diagram-scripts/portraits/` (sources below and on the deck's portrait credits slide) | Composite of the credited files |
+| `portrait-sheet.jpg` | Grid of the 42 authors on `schedule.md` with a photo, in order of first appearance, grayscale, with the year of the reading; Troup and Siskind, with none found, are left off (see Notes). A 70px clear band at the bottom keeps the caption plate off the last row | Made for this deck by `_diagram-scripts/syllabus_images.py` from the portrait files in the earlier decks and in `_diagram-scripts/portraits/` (sources below and on the deck's portrait credits slide) | Composite of the credited files |
 | `readings-timeline.png` | Every work on `schedule.md` (42, counting Kuhn and Chakrabarty, marked 📙), one dot per work, by year written, on a true-scale axis; gold primary, green overview | Made for this deck by `_diagram-scripts/syllabus_images.py` | Own work |
 | `incendie-plaine-du-cap-1791.jpg` | *Vue des 40 jours d'incendie des habitations de la plaine du Cap Français*, color etching by J.-B. Chapuy after Boquet (Carnavalet names Pierre-Jean Boquet; the margin reads "J. L. Boquet" or "P. J.", unclear at this resolution), after 1791; "Arrivée le 23 Août 1791." 1800×1317 at q84 from the 3840-wide Commons render | Musée Carnavalet G.29486, via Wikimedia Commons ("Vue des 40. jours d'incendie des habitations de la plaine du cap français. G.29486.jpg") | CC0 |
 | `bharat-mata-1905.jpg` | Abanindranath Tagore, *Bharat Mata*, 1905 (Commons notes the original title *Banga Mata*). 975×1800 at q86 from the 1044×1928 file | Wikimedia Commons ("Bharat Mata by Abanindranath Tagore.jpg") | Public domain |
+| `church-west-rock-1849.jpg` | Church, *West Rock, New Haven*, 1849 | `marx-structural-history` | Public domain |
+| `manchester-kersal-moor-1852.jpg` | Wyld, *Manchester from Kersal Moor*, 1852 | `marx-structural-history` | Public domain |
+| `lepanto-1571.jpg` | *The Battle of Lepanto*, unknown painter, late 16th century | `annales-longue-duree` | Public domain |
+| `olive-trees-1889.jpg` | Van Gogh, *The Olive Trees*, 1889 | `annales-longue-duree` | Public domain |
 | `gilbert-men-of-science.jpg` | Gilbert, *Men of Science Living in 1807–8* | `history-of-science` | Public domain |
 | `harvard-computers-1890.jpg` | The Harvard computers, about 1891 | `history-of-science` | Public domain |
 | `barricade-meissonier-1849.jpg` | Meissonier, *La Barricade*, 1849 | `marx-structural-history` | Public domain |
 | `barricade-vernet-1848.jpg` | Vernet, *Barricade dans la rue Soufflot* | `marx-structural-history` | Public domain |
-| `fenton-valley-balls-on-1855.jpg` | Fenton, *The Valley of the Shadow of Death*, 23 April 1855, cannonballs on the road. Commons `Valley_of_the_shadow_of_death.jpg` (LOC ppmsca.35546, [item 2001698869](https://www.loc.gov/item/2001698869/)), 1600px | new (2026-11-30) | Public domain |
-| `fenton-valley-balls-off-1855.jpg` | Fenton, the same view with the road clear. Commons `Valley_of_the_Shadow_of_Death.jpg`, a scan from *A World History of Photography* of the Science Museum, London print, 1920px reduced to 1600. No institutional scan of this exposure was found on Commons or at LOC | new (2026-11-30) | Public domain |
 | `fete-federation-1790.jpg` | Thévenin, *La Fête de la Fédération*, 1792 | `inventing-nations` | CC0 |
 | `pledge-whittier-1899.jpg` | Saluting the flag, Whittier Primary School, Hampton | `inventing-nations` | No known restrictions |
 | `gast-american-progress-1872.jpg` | Gast, *American Progress* | `environmental-history` | Public domain |
 | `rothstein-dust-storm-1936.jpg` | Rothstein, dust storm, Cimarron County | `environmental-history` | Public domain |
 | `phrenology-chart-wellcome.jpg` | French phrenology wall chart | `purpose-and-progress` | CC BY 4.0 |
 | `fmri-basal-ganglia.jpg` | Basal ganglia fMRI, Miller et al. 2014, a chronic fatigue syndrome study (Commons file description) | `purpose-and-progress` | CC BY 4.0 |
-| `dunmore-proclamation-1775.jpg` | Dunmore's proclamation | `1619-project-debate` | Public domain |
-| `dunlap-broadside-1776.jpg` | The Dunlap broadside | `1619-project` | Public domain |
 | `hodgin-hall-1904.jpg` | Hodgin Hall, 1904 | `public-space` | No known restrictions |
 | `hodgin-hall-2024.jpg` | Hodgin Hall, 2024 | `public-space` | CC BY 4.0 |
-| `zimmerman-1938.jpg` | Zimmerman Library before its additions | `ai-future-of-history` | No institutional restrictions (CSWR) |
 
 ## Notes
 
@@ -74,7 +76,7 @@ in the "From" column. Two are new downloads, and two were made for this deck.
   | Belasco | UMBC American Studies faculty page, via the Wayback Machine (2015) |
   | Gambino | *Smithsonian* author headshot (`tf-cmsv2-smithsonianmag-media` S3 file, found through the Wayback Machine's 2023 copy of her author page) |
 
-- **Still initials tiles: Troup and Siskind.** No photograph of Kathleen Troup
+- **Left off the grid: Troup and Siskind (author's call, 2026-12-01).** No photograph of Kathleen Troup
   turned up (publisher pages, Melbourne directories, a psychotherapy search).
   Janet Siskind, now a painter and printmaker, appears online only through her
   prints; the Olive Free Library's *S-AGE* show (2026) has one. A print could
@@ -84,6 +86,9 @@ in the "From" column. Two are new downloads, and two were made for this deck.
   of the Wayback copy; `schedule.md` lists the piece by title only.
 - **`water.svg`** is the background of the closing water slide, made for this
   deck (reveal 3.8 has no `data-background-gradient`).
+- **`fish-old.svg`, `fish-young-orange.svg`, `fish-young-yellow.svg`** are
+  the three fish on the water slide, drawn for this deck. The older fish is
+  drawn facing right and flipped inside the file, so it faces the young ones.
 
 - Re-fetch the two new images:
 
@@ -103,8 +108,21 @@ in the "From" column. Two are new downloads, and two were made for this deck.
 
 | File | Picture and source | License |
 |---|---|---|
-| `david-oath-horatii-1784.jpg` | David, *Le Serment des Horaces*, Louvre INV 3692. Commons photo by Shonagon, 2025 (10051px), reduced to 1600. *Not* the Google Art Project file, which is Girodet's 1786 copy | Public domain |
+| `lucretia-botticelli-gardner.jpg` | Botticelli, *The Story of Lucretia*, about 1500–01, Isabella Stewart Gardner Museum. **Seen in class:** copied unchanged (1800×848) from `big-picture-review`, the same file as `greeks-evidence-and-purpose`; replaces David (2026-12-01) | Public domain |
 | `leutze-washington-delaware-1851.jpg` | Leutze, Met, Commons `Washington_Crossing_the_Delaware_MET_DP215410.jpg`, 1600px | CC0 |
 | `vendome-column-fallen-1871.jpg` | Braquehais, May 1871, Musée Carnavalet PH20148 (Paris Musées), 1600px | CC0 |
-| `thanksgiving-postcard-1909.jpg` | *Thanksgiving Greetings*, postcard, 1909, Missouri Historical Society 153575, 1600px tall | Public domain |
+| `jello-jewels-1949.jpg` | General Foods, Jell-O advertisement, “Cool, Colorful Jell-O Jewels!”, *Ladies' Home Journal*, August 1949. Commons `Jell_O_jewels_LHJ_Aug_1949.jpg` (from the Internet Archive scan, `ladieshomejourna66julwyet`), 1682×2274 reduced to 1331×1800 at q86. Replaces the 1909 Thanksgiving postcard (2026-12-01) | Public domain (Commons; a 1949 periodical ad, presumably not renewed) |
+| `firdos-square-2003.jpg` | The statue of Saddam Hussein pulled down in Firdos Square, 9 April 2003. **Seen in class** (`purpose-and-progress`, at 1200px); here the full 1700×1072 Commons file `SaddamStatue.jpg` (U.S. DoD, defense.gov igphoto 2001082028), as downloaded. Added 2026-12-01 | Public domain |
+
+**Added 2026-12-01, the Zimmerman close:**
+
+| File | Picture and source | License |
+|---|---|---|
+| `zimmerman-library-2010.jpg` | Zimmerman Library, 11 May 2010, the entrance on the plaza. John Phelan, Commons "Zimmerman Library, UNM, Albuquerque NM.jpg"; copied unchanged (1800×1350) from `ai-future-of-history`, where it is `zimmerman-library.jpg` | **CC BY-SA 3.0**, on the credits slide |
+| `zimmerman-west-entrance.jpg` | "Library - Zimmerman - exterior - west entrance," 1940s? (catalog date). The catalog note: "This was the main entrance to the building but is no longer in use." CSWR ULPhotoImag 3038, UNMA 028 box 66, acc 028 066 043; IIIF full size 794×532, as downloaded | No institutional restrictions (CSWR) |
+| `zimmerman-aerial-1964.jpg` | "Library - Zimmerman - exterior - aerial view with parking lot," June 1964, "prior to 1972 addition" per the catalog. CSWR ULPhotoImag 3083, acc 028 066 070; 784×527 as downloaded | No institutional restrictions (CSWR) |
+
+The two CSWR scans are the archive's largest copies (1.3 × 0.9 in. slides), so
+the west entrance is soft as a full bleed. deck-check does not measure bleed
+backgrounds, so it does not warn.
 

@@ -21,6 +21,7 @@
  *   label      — JetBrains Mono caps, gold        .eyebrow, .label, .num
  *   claim      — Fraunces semibold, green         .main-point, .card h4, .flow h4
  *                — the same, in the text color      .takehome (green is for titles only)
+ *   card title — Inter semibold, upright, orange  .cards.sans h4, .cards.stats h4 (opt-in)
  *   source     — Fraunces italic behind a rule    .quote (gold), .pull-quote (teal)
  *   question   — Inter semibold, upright, white   .question, ul.questions, .ask,
  *                                                 .provocation
@@ -113,6 +114,11 @@
  *                    a .two-up div in the <figure> holds a pair, side by
  *                    side for portraits, .two-up.stack for two landscapes
  *   .cards.four    — four abreast, for an arc of more than four parts
+ *                    (.cards.nine: three rows of three; .cards.ten: two
+ *                    rows of five)
+ *   .cards.stats   — numbers as cards: a large Inter figure as each
+ *                    card's heading, a short label as its text (.three
+ *                    for two rows of three)
  *   ul.credits     — the image-credits slide closing an image-review deck
  *
  * Add `fragment` to any of the above to have it reveal on click, per
@@ -144,6 +150,7 @@
 	--ts-heading-2: #6fb3a0;
 	--ts-heading-3: #d9b26a;
 	--ts-accent: #d9b26a;
+	--ts-card-title: #e8874a;   /* orange: .cards.sans and .cards.stats titles */
 }
 
 html, body, .reveal {
@@ -634,6 +641,54 @@ html, body, .reveal {
 	line-height: 1.35;
 }
 
+/* Five abreast, two rows: an arc of ten parts. Four abreast would need a
+   third row and run off the slide. The columns are narrow, so keep each
+   card to a short heading and one short sentence. */
+.reveal .cards.ten {
+	grid-template-columns: repeat(5, minmax(0, 1fr));
+	gap: 0.45em 0.7em;
+}
+
+.reveal .cards.ten .card h4 {
+	font-size: 0.5em;
+	margin-bottom: 0.15em;
+}
+
+.reveal .cards.ten .card p {
+	font-size: 0.38em;
+	line-height: 1.35;
+}
+
+/* At the usual letter-spacing a long concept name ("Historical
+   representation") breaks mid-word in a fifth-width column. */
+.reveal .cards.ten .card .num {
+	font-size: 0.36em;
+	letter-spacing: 0.06em;
+}
+
+/* .cards.stats: numbers as cards (the syllabus by the numbers in
+   course-review). Each card's #### is a figure ("2,450 years"), set large in
+   the card-title face (Inter semibold, orange). Its one line
+   of text says what was counted. Use with .three for two rows of three.
+   Keep each label to a line or two: the figure is the point. */
+.reveal .cards.stats {
+	gap: 0.6em 1.2em;
+	margin-top: 0.6em;
+}
+
+.reveal .cards.stats .card h4 {
+	letter-spacing: -0.015em;
+	font-variant-numeric: lining-nums;
+	font-size: 0.9em;
+	line-height: 1.05;
+	margin: 0 0 0.2em 0;
+}
+
+.reveal .cards.stats .card p {
+	font-size: 0.42em;
+	line-height: 1.4;
+}
+
 .reveal .card {
 	border-top: 2px solid var(--ts-heading-2);
 	padding: 0.4em 0 0 0;
@@ -656,6 +711,20 @@ html, body, .reveal {
 	color: var(--ts-heading-1);
 	margin: 0 0 0.2em 0;
 	font-weight: 600;
+}
+
+/* .cards.sans (and every .cards.stats): card titles as their own level,
+   Inter, upright, sentence case, orange, so a grid of them never reads as
+   more slide headlines. Opt-in per deck; course-review uses it throughout. */
+.reveal .cards.sans .card h4,
+.reveal .cards.stats .card h4 {
+	font-family: 'Inter', system-ui, sans-serif;
+	font-style: normal;
+	font-weight: 600;
+	text-transform: none;
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	color: var(--ts-card-title);
 }
 
 .reveal .card p {
@@ -1189,8 +1258,12 @@ html, body, .reveal {
 	display: block;
 	width: auto;
 	max-width: 100%;
-	max-height: 392px;
+	max-height: 430px;
 	margin: 0 auto;
+	/* no frame: the chart draws on the slide's own background */
+	border: none;
+	box-shadow: none;
+	background: none;
 }
 
 .reveal section.chart .takehome {
@@ -1203,34 +1276,134 @@ html, body, .reveal {
 }
 
 /* section.water: the closing "This is water" slide of the course review
-   (making-history/slides/course-review). A deep-water gradient set with
-   data-background-gradient, bubbles rising behind the text, and the
-   fish's lines set large. reveal 3.8 has no data-background-gradient, so
-   the water is an SVG background image (course-review/images/water.svg). Lines: p.fish (the dialogue, Fraunces italic),
-   p.see (the closing question, sans, accent). Bubbles are decoration:
-   <div class="bubbles" aria-hidden="true"> with empty <i> children. */
+   (making-history/slides/course-review). reveal 3.8 has no
+   data-background-gradient, so the water is an SVG background image
+   (course-review/images/water.svg). Bubbles rise behind everything:
+   <div class="bubbles" aria-hidden="true"> with empty <i> children.
+
+   The story is told by drawn fish in a .tank, a fixed 880x420 stage. Each
+   fish is a .swimmer holding an <img> of images/fish-*.svg, and each line is
+   a p.speech, a speech bubble whose ::after is its tail; both are placed in
+   the tank absolutely. The older fish and its line are fade-out fragments:
+   on the first click its line goes at once and the fish swims up, over the
+   two young fish and off the left edge; the young fish's line waits until
+   it has passed. p.see is the closing question (sans, accent). */
 .reveal section.water {
 	text-align: center;
 }
 
-.reveal section.water .eyebrow { color: #9fd6d0; margin-bottom: 1.2em; }
+.reveal section.water .eyebrow { color: #9fd6d0; margin-bottom: 0.3em; }
 
-.reveal section.water p.fish {
+.reveal section.water .tank {
+	position: relative;
+	width: 880px;
+	height: 420px;
+	margin: 0 auto;
+}
+
+.reveal section.water .swimmer { position: absolute; margin: 0; }
+
+.reveal section.water .swimmer img {
+	display: block;
+	width: 100%;
+	height: auto;
+	max-width: none;
+	max-height: none;
+	margin: 0;
+	border: 0;
+	background: none;
+	box-shadow: none;
+	filter: drop-shadow(0 12px 14px rgba(0, 0, 0, 0.35));
+	animation: fish-bob 4.5s ease-in-out infinite;
+}
+
+.reveal section.water .swimmer.old     { width: 250px; right: 40px; top: 190px; }
+.reveal section.water .swimmer.young-a { width: 180px; left: 120px; top: 200px; }
+.reveal section.water .swimmer.young-b { width: 150px; left: 40px;  top: 300px; }
+.reveal section.water .swimmer.young-a img { animation-delay: -1.5s; }
+.reveal section.water .swimmer.young-b img { animation-delay: -3s; animation-duration: 4s; }
+
+/* The older fish swims past. Three animations on three properties, so
+   each eases on its own and the path curves: swim-x moves `translate`
+   (left, speeding up, fading at the end), swim-y moves `transform` (up
+   over the young fish) and swim-tilt the `rotate` (nose up on the rise).
+   The fade-out fragment's own hiding is held off until swim-x ends. */
+.reveal .slides section.water .swimmer.old.fragment.fade-out.visible {
+	opacity: 1;
+	visibility: inherit;
+	animation: swim-x 2.6s ease-in forwards, swim-y 2.6s ease-in-out forwards, swim-tilt 2.6s ease-in-out forwards;
+}
+
+/* the young fish answers once the older one is out of the way */
+.reveal .slides section.water .speech.young.fragment.visible {
+	transition: opacity 0.5s ease 2.1s, visibility 0.5s 2.1s;
+}
+
+.reveal section.water .swimmer { z-index: 1; }
+.reveal section.water .speech  { z-index: 2; }
+
+@keyframes swim-x {
+	0%   { translate: 0 0; opacity: 1; visibility: visible; }
+	85%  { opacity: 1; }
+	100% { translate: -1050px 0; opacity: 0; visibility: hidden; }
+}
+
+@keyframes swim-y {
+	0%   { transform: translateY(0); }
+	45%  { transform: translateY(-150px); }
+	100% { transform: translateY(-170px); }
+}
+
+@keyframes swim-tilt {
+	0%   { rotate: 0deg; }
+	25%  { rotate: 8deg; }
+	55%  { rotate: 0deg; }
+	100% { rotate: -2deg; }
+}
+
+.reveal section.water .speech {
+	position: absolute;
+	margin: 0;
+	padding: 0.4em 0.75em 0.45em;
+	background: #f2fbf8;
+	color: #062a33;
+	border-radius: 0.8em;
 	font-family: 'Fraunces', Georgia, serif;
 	font-style: italic;
-	font-size: 1.35em;
+	font-size: 1em;
 	line-height: 1.2;
-	color: #e9f7f4;
-	margin: 0.2em 0;
-	text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
+	text-align: left;
+	white-space: nowrap;
+	box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
 }
+
+.reveal section.water .speech::after {
+	content: "";
+	position: absolute;
+	top: 100%;
+	width: 36px;
+	height: 44px;
+	margin-top: -1px;
+	background: inherit;
+}
+
+/* each tail leans toward its speaker's mouth */
+.reveal section.water .speech.old   { right: 70px; top: 40px; }
+.reveal section.water .speech.old::after   { left: 150px; clip-path: polygon(0 0, 100% 0, 25% 100%); }
+.reveal section.water .speech.young { left: 100px; top: 40px; }
+.reveal section.water .speech.young::after { left: 175px; clip-path: polygon(0 0, 100% 0, 45% 100%); }
 
 .reveal section.water p.see {
 	font-family: 'Inter', system-ui, sans-serif;
 	font-weight: 600;
 	font-size: 0.9em;
 	color: var(--ts-accent);
-	margin-top: 1.4em;
+	margin-top: 0.5em;
+}
+
+@keyframes fish-bob {
+	0%, 100% { transform: translateY(0) rotate(0deg); }
+	50%      { transform: translateY(-9px) rotate(-1.5deg); }
 }
 
 .reveal section.water .bubbles {
@@ -1274,4 +1447,7 @@ html, body, .reveal {
 
 @media (prefers-reduced-motion: reduce) {
 	.reveal section.water .bubbles i { animation: none; display: none; }
+	.reveal section.water .swimmer img { animation: none; }
+	.reveal .slides section.water .swimmer.old.fragment.fade-out.visible { animation: none; opacity: 0; visibility: hidden; }
+	.reveal .slides section.water .speech.young.fragment.visible { transition-delay: 0s; }
 }

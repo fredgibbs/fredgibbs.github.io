@@ -46,8 +46,8 @@ FONTS = ("@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,op
 
 
 def timeline():
-    W, H = 1800, 900
-    x0, x1, y0 = 110, 1690, 690          # plot left, right, baseline
+    W, H = 1680, 800                      # tight margins: the slide shows it full width
+    x0, x1, y0 = 70, 1610, 690           # plot left, right, baseline
     lo, hi = -500, 2050
     X = lambda yr: x0 + (yr - lo) / (hi - lo) * (x1 - x0)
     r, gap = 11, 2                        # 22px dots with a 2px surface ring
@@ -84,7 +84,7 @@ def timeline():
     s.append(f'<text x="{x0}" y="70" fill="{MUTED}" font-family="JetBrains Mono" font-size="24" letter-spacing="3">ASSIGNED READINGS · BY YEAR WRITTEN</text>')
     s.append(f'<circle cx="{x0+11}" cy="112" r="11" fill="{GOLD}"/><text x="{x0+32}" y="121" fill="{INK}" font-family="Inter" font-size="28">Primary source ({np})</text>')
     s.append(f'<circle cx="{x0+331}" cy="112" r="11" fill="{AQUA}"/><text x="{x0+352}" y="121" fill="{INK}" font-family="Inter" font-size="28">Overview ({ns})</text>')
-    s.append(f'<text x="{x0}" y="{H-40}" fill="{MUTED}" font-family="JetBrains Mono" font-size="20">One dot per work on schedule.md; a work assigned twice appears once. Ancient dates are approximate.</text>')
+    s.append(f'<text x="{x0}" y="{H-22}" fill="{MUTED}" font-family="JetBrains Mono" font-size="20">One dot per work on schedule.md; a work assigned twice appears once. Ancient dates are approximate.</text>')
     s.append("</svg>")
     page = f"<!doctype html><meta charset=utf-8><style>{FONTS} html,body{{margin:0;background:{BG}}}</style>{''.join(s)}"
     open(f"{OUT}/readings-timeline.html", "w").write(page)
@@ -167,7 +167,8 @@ def tile(n, y, p, pos):
 
 def portrait_sheet():
     W, H = 1800, 1220  # 70px clear band under the grid for the bleed caption plate
-    tiles = "".join(tile(*t) for t in PORTRAITS)
+    # Authors with no photo found (Troup, Siskind) are left off the grid.
+    tiles = "".join(tile(*t) for t in PORTRAITS if src(t[2]))
     css = f"""{FONTS}
 html,body{{margin:0;width:{W}px;height:{H}px;background:{BG};overflow:hidden}}
 .grid{{display:grid;grid-template-columns:repeat(9,1fr);gap:14px 14px;padding:22px 30px}}

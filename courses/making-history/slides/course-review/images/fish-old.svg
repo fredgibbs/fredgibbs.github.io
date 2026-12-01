@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 150">
+  <!-- The older fish, facing left (drawn facing right and flipped), with a
+       heavy lid, a brow and whiskers, for the closing water slide of the
+       course-review deck. Drawn for this deck. -->
+  <g transform="translate(260,0) scale(-1,1)">
+    <g stroke="#2c4f5c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M72,75 L16,28 Q36,75 16,122 Z" fill="#4f7887"/>
+      <path d="M104,36 C116,4 168,2 188,34 Z" fill="#4f7887"/>
+      <path d="M124,114 C128,140 154,144 166,116 Z" fill="#4f7887"/>
+      <path d="M58,75 C84,20 178,14 228,66 Q238,75 228,84 C178,136 84,130 58,75 Z" fill="#86adba"/>
+    </g>
+    <g stroke="#2c4f5c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.5" fill="none">
+      <path d="M26,46 L56,72"/><path d="M26,104 L56,78"/>
+    </g>
+    <g stroke="#4f7887" stroke-width="2.2" stroke-linecap="round" fill="none" stroke-opacity="0.75">
+      <path d="M110,50 q-9,9 0,18"/><path d="M130,46 q-9,9 0,18"/><path d="M150,46 q-9,9 0,18"/>
+      <path d="M100,68 q-9,9 0,18"/><path d="M120,66 q-9,9 0,18"/><path d="M140,66 q-9,9 0,18"/><path d="M160,66 q-9,9 0,18"/>
+      <path d="M110,86 q-9,9 0,18"/><path d="M130,88 q-9,9 0,18"/><path d="M150,88 q-9,9 0,18"/>
+    </g>
+    <path d="M84,94 C116,118 178,116 214,88 C178,106 116,108 84,94 Z" fill="#fff" fill-opacity="0.22"/>
+    <path d="M178,42 C166,62 166,92 178,112" fill="none" stroke="#2c4f5c" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M150,82 C142,98 126,108 114,106 C126,96 136,86 150,82 Z" fill="#4f7887" stroke="#2c4f5c" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="200" cy="60" r="11" fill="#fff" stroke="#2c4f5c" stroke-width="2.2"/>
+    <circle cx="203" cy="62" r="5.5" fill="#062a33"/>
+    <path d="M188.5,59 A11.5,11.5 0 0 1 211.5,59 Z" fill="#5f8796" stroke="#2c4f5c" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M186,44 Q200,35 214,44" fill="none" stroke="#2c4f5c" stroke-width="4" stroke-linecap="round"/>
+    <path d="M232,78 Q224,84 214,81" fill="none" stroke="#2c4f5c" stroke-width="3" stroke-linecap="round"/>
+    <g stroke="#2c4f5c" stroke-width="2.5" stroke-linecap="round" fill="none">
+      <path d="M226,82 C238,96 240,112 230,124"/>
+      <path d="M218,84 C222,100 218,114 206,122"/>
+    </g>
+  </g>
+</svg>

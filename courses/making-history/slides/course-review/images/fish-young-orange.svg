@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 130">
+  <!-- A young fish, facing right, for the closing water slide of the
+       course-review deck. Drawn for this deck. -->
+  <g stroke="#9a560e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M62,65 L14,26 Q30,65 14,104 Z" fill="#e07b24"/>
+    <path d="M92,32 C104,6 140,6 156,30 Z" fill="#e07b24"/>
+    <path d="M108,96 C112,118 132,122 142,98 Z" fill="#e07b24"/>
+    <path d="M50,65 C74,20 150,16 190,58 Q198,65 190,72 C150,114 74,110 50,65 Z" fill="#f2a541"/>
+  </g>
+  <g stroke="#9a560e" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55" fill="none">
+    <path d="M24,44 L48,62"/><path d="M24,86 L48,68"/>
+  </g>
+  <path d="M74,82 C104,104 152,102 182,76 C150,92 104,94 74,82 Z" fill="#fff" fill-opacity="0.3"/>
+  <path d="M148,38 C138,54 138,78 148,94" fill="none" stroke="#9a560e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M128,70 C120,84 106,92 96,90 C106,82 114,74 128,70 Z" fill="#e07b24" stroke="#9a560e" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="168" cy="52" r="9.5" fill="#fff" stroke="#9a560e" stroke-width="2"/>
+  <circle cx="171" cy="52" r="5" fill="#062a33"/>
+  <circle cx="172.8" cy="49.8" r="1.6" fill="#fff"/>
+  <path d="M193,67 Q187,72 180,70" fill="none" stroke="#9a560e" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

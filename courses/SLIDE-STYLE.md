@@ -214,6 +214,7 @@ says what kind of line it is.
 |---|---|---|---|
 | Label | the deck's signposts | `.eyebrow`, `.label`, `.num` | mono capitals, gold |
 | Claim | the deck's argument | `.main-point`, card and step headings; `.takehome` | Fraunces semibold: green for the titles, the text color for the `.takehome` |
+| Card title (opt-in) | a card's name for its item | headings in `.cards.sans` and `.cards.stats` ("2,450 years"); `course-review` uses it for every grid | Inter semibold, upright, sentence case, orange (`--ts-card-title`) |
 | Source | the past's, or a historian's | `.quote`; `.pull-quote` for a supporting one | Fraunces italic behind a rule: gold, or teal for the supporting one |
 | Question | the room's | `.question`, `ul.questions`, `.ask`, `.provocation` | Inter semibold, upright, white |
 | Commentary | the deck explaining | `.reveal-block` text, `.detail`, card text, throughline answers | Inter, muted |
@@ -326,6 +327,11 @@ slide.
   than a contrast (model: "Uses of history" in `course-review`). Three or four
   pictures, one use or idea each, each with its own bleed and explainer. The
   question about the whole run goes in the last explainer's speaker notes.
+- **A concept the pictures can't carry gets text slides instead,** two or
+  three in the review-slide form (`.quote`, one block, then a `.takehome` or
+  `.question`), or a `.cards.three` with one card per step. Model: "Historical
+  fact" in `course-review`, three Carr slides in place of a picture pair that
+  made the point about one photograph rather than about facts.
 - **The explainer has no caption, eyebrow or headline.** The bleed before it
   already named the picture; what a caption would add goes in the speaker
   notes (`<aside class="notes">`).
@@ -333,7 +339,11 @@ slide.
 The one exception to "Don't comment on the course": an image-review deck may
 open with a short critique of the syllabus itself (who is on it, when the
 readings were written), so the room remembers that the course is one person's
-version. Keep it to two or three slides and in the deck's register. Use "I" for
+version. Keep it to two or three slides and in the deck's register. A
+`.cards.three.stats` slide (six figures counted from `schedule.md`: years,
+readings, authors, pages and the like, set as card titles) can set up the breadth that a timeline
+then shows to be lopsided. Count from the schedule, put the method in the
+slide's comment, and write "at least" on any figure that is a floor. Use "I" for
 the instructor's choices, as `schedule.md` does.
 
 **Skip orientation furniture.** A transition needs a sentence, not a diagram.
