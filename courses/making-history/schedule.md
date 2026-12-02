@@ -591,7 +591,12 @@ So, what have we done exactly? This class has been a story about history. What o
 ## Finals Week: FINISH UP!
 
 {% include alert.html class='danger' title='Campus History essay due' text="
-**Your pull request must be submitted before the end of finals week** — see [Submitting Your Essay](https://amaranth.unm.edu/campus-history/submitting-your-essay/) for the checklist and the mechanics. See the [archive guide](campus-history-human) and [AI research guide](campus-history-ai).
+Two steps, both **before the end of finals week**:
+
+1. **Open your pull request.** See [Submitting Your Essay](https://amaranth.unm.edu/campus-history/submitting-your-essay/) for the checklist and the mechanics.
+2. **Submit your essay's URL to the Campus History assignment in Canvas.** Just the URL, not the essay.
+
+See the [archive guide](campus-history-human) and [AI research guide](campus-history-ai).
 "%}
 
 {% include alert.html class='danger' title='Final Course Reflection due' text="

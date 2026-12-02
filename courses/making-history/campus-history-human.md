@@ -115,5 +115,14 @@ The grade distinction comes down to how seriously you engaged with the archive a
 
 ---
 
+## Submit
+
+Two steps, both before the end of finals week:
+
+1. **Open a pull request** to the main Campus History site. [Submitting Your Essay](https://amaranth.unm.edu/campus-history/submitting-your-essay/) has the checklist and the steps.
+2. **Submit your essay's URL to the Campus History assignment in Canvas**: the address of the essay on your own site, `https://YOUR-USERNAME.github.io/campus-history/essays/your-folder-name/`. Just the URL, not the essay.
+
+---
+
 ## Questions
 Reach out if anything is unclear — especially before your CSWR visit. A quick conversation can save a lot of confusion in the reading room.
